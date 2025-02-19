@@ -1,0 +1,11 @@
+{
+    "@@locale": "en",
+    "onboardingTitle": "doctor",
+    "@onboardingTitle": {
+        "description": "Find your doctor online"
+    },
+    "mdpTexte": "mdp",
+    "@mdpTexte": {
+        "description": "Forgot Password"
+    }
+}
