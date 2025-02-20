@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/pages/login/view/login_Page.dart';
+import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 
 class SignUp_Page extends StatelessWidget {
   const SignUp_Page({super.key});
@@ -8,6 +10,7 @@ class SignUp_Page extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        backgroundColor: const Color.fromARGB(255, 246, 241, 243),
         elevation: 0,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back, color: Colors.black),
@@ -30,7 +33,7 @@ class SignUp_Page extends StatelessWidget {
               const SizedBox(height: 20),
               Center(
                 child: Image.asset(
-                  "../../assets/loginPhoto.png",
+                  Assets.image.loginPhoto.path,
                   height: 200,
                 ),
               ),
@@ -78,27 +81,14 @@ class SignUp_Page extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 30),
-              Container(
-                width: 330,
-                height: 60,
-                child: ElevatedButton(
-                  onPressed: () {
-                    // Ajoutez ici la logique de ce qui se passe lorsque le bouton est pressé
-                  },
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.blue,
-                    foregroundColor: Colors.white,
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 30, vertical: 15),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(20),
-                    ),
-                  ),
-                  child: const Text(
-                    'Se Connecter',
-                    style: TextStyle(fontSize: 18, color: Colors.white),
-                  ),
-                ),
+              ButtonReutilisable(
+                text: "S'inscrire",
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const SignUp_Page()),
+                  );
+                },
               ),
               Padding(
                 padding: const EdgeInsets.only(bottom: 20, top: 20),
@@ -106,7 +96,7 @@ class SignUp_Page extends StatelessWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                     const Text(
+                      const Text(
                         "ou continuer avec",
                         style: TextStyle(fontSize: 16, color: Colors.black),
                       ),
@@ -121,34 +111,34 @@ class SignUp_Page extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(left: 29, right: 29),
                     child: Image.asset(
-                      "../../assets/google.png",
-                      width: 35,
+                      Assets.image.google.path,
+                      width: 25,
                     ),
                   ),
                   Icon(Icons.apple),
                 ],
               ),
-               Center(
-                 child: GestureDetector(
-                          onTap: () {
-                            Navigator.pushReplacement(
-                              context,
-                              MaterialPageRoute(
-                                builder: (context) => const Login_Page(),
-                              ),
-                            );
-                          },
-                          child: const Text(
-                            "j'ai déjà un compte",
-                            style: TextStyle(
-                              fontSize: 16,
-                              color: Colors.blue,
-                              decoration: TextDecoration.underline,
-                            ),
-                          ),
-                        ),
-               ),
-                    
+              SizedBox(height: 15),
+              Center(
+                child: GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const Login_Page(),
+                      ),
+                    );
+                  },
+                  child: const Text(
+                    "j'ai déjà un compte",
+                    style: TextStyle(
+                      fontSize: 16,
+                      color: Colors.blue,
+                      decoration: TextDecoration.underline,
+                    ),
+                  ),
+                ),
+              ),
             ],
           ),
         ),

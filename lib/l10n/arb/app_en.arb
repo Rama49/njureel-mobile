@@ -1,11 +1,36 @@
 {
-    "@@locale": "en",
-    "onboardingTitle": "doctor",
-    "@onboardingTitle": {
-        "description": "Find your doctor online"
-    },
-    "mdpTexte": "mdp",
-    "@mdpTexte": {
-        "description": "Forgot Password"
-    }
+  "@@locale": "en",
+  "onboardingTitle": "Find your doctor online",
+  "@onboardingTitle": {
+    "description": "Find your doctor online"
+  },
+  "mdpTexte": "Forgot Password",
+  "@mdpTexte": {
+    "description": "Forgot Password"
+  },
+  "mdpVerify": "Verify your Email",
+  "@mdpVerify": {
+    "description": "Verify your Email"
+  },
+  "numero": "Verify your Number",
+  "@numero": {
+    "description": "Verify your Number"
+  },
+  "mdpSent": "please enter the 4 digit code sent to",
+  "codeVerify": "Verify",
+  "password": "Create new password",
+  "labelText": "Enter your phone password",
+  "confirmText": "Confirm your password",
+  "save": "Save",
+  "congrat": "Congratulations",
+  "textCongrat": "Your account is ready to use. You will be redirected to the home page if you click on the save button",
+  "profil": "fill your profil",
+  "name": "full name",
+  "username": "username",
+  "emailAdresse": "Email Adresse",
+  "phoneNumber": "Phone Number",
+  "birth": "dd/mm/yy",
+  "gender": "Gender"
+
+
 }

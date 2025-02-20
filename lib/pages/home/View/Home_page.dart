@@ -11,22 +11,20 @@ class Home_page extends StatelessWidget {
       body: Column(
         children: [
           Expanded(
-            child: SingleChildScrollView(
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Center(
-                  child: Column(
-                    children: [
-                      OnboardingPage(  onTap: () {
-                          Navigator.pushReplacement(
-                            context,
-                            MaterialPageRoute(
-                              builder: (context) => const OnboardingScreen(),
-                            ),
-                          );
-                        },)
-                    ],
-                  ),
+            child: Padding(
+              padding: const EdgeInsets.only(right: 20, left: 20),
+              child: Center(
+                child: Column(
+                  children: [
+                    OnboardingPage(  onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const OnboardingScreen(),
+                          ),
+                        );
+                      },)
+                  ],
                 ),
               ),
             ),

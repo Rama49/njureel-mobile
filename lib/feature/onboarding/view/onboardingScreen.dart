@@ -21,22 +21,26 @@ class OnboardingScreen extends StatelessWidget {
               );
             },
           ),
-          OnboardingPage2(  onTap: () {
-                          Navigator.pushReplacement(
-                            context,
-                            MaterialPageRoute(
-                              builder: (context) => const OnboardingScreen(),
-                            ),
-                          );
-                        },),
-      OnbordingPage3( onTap: () {
+          OnboardingPage2(
+            onTap: () {
               Navigator.pushReplacement(
                 context,
                 MaterialPageRoute(
                   builder: (context) => const OnboardingScreen(),
                 ),
               );
-            },)
+            },
+          ),
+          OnbordingPage3(
+            onTap: () {
+              Navigator.pushReplacement(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const OnboardingScreen(),
+                ),
+              );
+            },
+          )
         ],
       ),
     );

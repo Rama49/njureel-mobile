@@ -13,16 +13,20 @@ class $AssetsImageGen {
   const $AssetsImageGen();
 
   /// File path: assets/illustration.png
-  AssetGenImage get illustration => const AssetGenImage('assets/illustation.png');
+  AssetGenImage get illustration =>
+      const AssetGenImage('assets/illustation.png');
 
   /// File path: assets/illustration1.png
-  AssetGenImage get illustration1 => const AssetGenImage('assets/illustation1.png');
+  AssetGenImage get illustration1 =>
+      const AssetGenImage('assets/illustation1.png');
 
   /// File path: assets/illustration2.png
-  AssetGenImage get illustration2 => const AssetGenImage('assets/illustation2.png');
+  AssetGenImage get illustration2 =>
+      const AssetGenImage('assets/illustation2.png');
 
   /// File path: assets/illustration3.png
-  AssetGenImage get illustration3 => const AssetGenImage('assets/illustation3.png');
+  AssetGenImage get illustration3 =>
+      const AssetGenImage('assets/illustation3.png');
 
   /// File path: assets/illustration3.png
   AssetGenImage get google => const AssetGenImage('assets/google.png');
@@ -30,15 +34,35 @@ class $AssetsImageGen {
   /// File path: assets/icon.png
   AssetGenImage get icon => const AssetGenImage('assets/icon.png');
 
-    /// File path: assets/cle.png
+  /// File path: assets/cle.png
   AssetGenImage get cle => const AssetGenImage('assets/cle.png');
 
-      /// File path: assets/loginPhoto.png
+  /// File path: assets/loginPhoto.png
   AssetGenImage get loginPhoto => const AssetGenImage('assets/loginPhoto.png');
 
+  /// File path: assets/enveloppe.png
+  AssetGenImage get enveloppe => const AssetGenImage('assets/enveloppe.png');
+
+/// File path: assets/succes.png
+  AssetGenImage get succes => const AssetGenImage('assets/succes.png');
+
+  /// File path: assets/successful.png
+  AssetGenImage get successful => const AssetGenImage('assets/successfull.png');
+
   /// List of all assets
-  List<AssetGenImage> get values =>
-      [illustration, illustration1, illustration2, illustration3, google, icon, cle, loginPhoto];
+  List<AssetGenImage> get values => [
+        illustration,
+        illustration1,
+        illustration2,
+        illustration3,
+        google,
+        icon,
+        cle,
+        loginPhoto,
+        enveloppe,
+        succes,
+        successful
+      ];
 }
 
 class Assets {

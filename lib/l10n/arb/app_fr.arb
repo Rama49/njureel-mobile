@@ -1,11 +1,35 @@
 {
-    "@@locale": "fr",
-    "onboardingTitle": "médecin",
-    "@onboardingTitle": {
-        "description": "Trouver votre médecin en ligne"
-    },
-    "mdpTexte": "mdp",
-    "@mdpTexte": {
-        "description": "Mot de passe Oublie"
-    }
+  "@@locale": "fr",
+  "onboardingTitle": "Trouver votre médecin en ligne",
+  "@onboardingTitle": {
+    "description": "Trouver votre médecin en ligne"
+  },
+  "mdpTexte": "Mot de passe Oublie",
+  "@mdpTexte": {
+    "description": "Mot de passe Oublie"
+  },
+  "mdpVerify": "Verifie votre email",
+  "@mdpVerify": {
+    "description": "Verifie votre email"
+  },
+  "numero": "Verifie votre numero",
+  "@numero": {
+    "description": "Verifie votre numero"
+  },
+  "mdpSent": "veuillez saisir le code à 4 chiffres envoyé à",
+  "codeVerify": "Verifier",
+  "password": "Creer un nouveau mot de passe",
+  "labelText": "Entrez votre mot de passe",
+  "confirmText": "Confirmez votre mot de passe",
+  "save": "Sauvegarder",
+  "congrat": "félicitations",
+  "textCongrat": "Votre compte est prêt à être utilisé. Vous serez redirigé vers la page d'accueil si vous cliquez sur le bouton sauvegarder",
+  "profil": "Mettez votre profil",
+  "name": "nom et prénom",
+  "username": "nom d'utilisateur",
+  "emailAdresse": "Adresse Email",
+  "phoneNumber": "Numéro de téléphone",
+  "birth": "jj/mm/aa",
+  "gender": "Genre"
+
 }

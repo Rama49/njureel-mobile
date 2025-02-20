@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
-import 'package:njureel/pages/login/view/login_Page.dart';
-import 'package:njureel/reutilisable/view/View.dart';
+import 'package:njureel/pages/mdpVerifie/view/MdpVerifie.dart';
+import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 
 class Mdp_Page extends StatelessWidget {
   const Mdp_Page({super.key});
@@ -11,7 +11,7 @@ class Mdp_Page extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.white,
+        backgroundColor: const Color.fromARGB(255, 246, 241, 243),
         elevation: 0,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back, color: Colors.black),
@@ -25,92 +25,118 @@ class Mdp_Page extends StatelessWidget {
         ),
         centerTitle: true,
       ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.all(16.0),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const SizedBox(height: 20),
-              Center(
-                child: Image.asset(
-                  Assets.image.cle.path,
-                  height: 200,
+      body: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const SizedBox(height: 20),
+            Center(
+              child: Image.asset(
+                Assets.image.cle.path,
+                height: 200,
+              ),
+            ),
+            const SizedBox(height: 20),
+            Padding(
+              padding: const EdgeInsets.only(left: 30),
+              child: Text(
+                  "sélectionnez les détails de Confael que nous devons utiliser pour réinitialiser votre mot de passe",style: TextStyle(fontSize: 15)),
+            ),
+            const SizedBox(height: 30),
+            Padding(
+              padding: const EdgeInsets.only(top: 15, bottom: 15),
+              child: Card(
+                color: Colors.white,
+                shape: RoundedRectangleBorder(
+                  side: const BorderSide(color: Colors.white, width: 1),
+                  borderRadius: BorderRadius.circular(10),
                 ),
-              ),
-              const SizedBox(height: 20),
-              Text(
-                  "sélectionnez les détails de Confael que nous devons utiliser pour réinitialiser votre mot de passe"),
-              const SizedBox(height: 30),
-              Row(
-                children: [
-                  Image.asset(Assets.image.icon.path),
-                  Column(
+                child: Padding(
+                  padding: const EdgeInsets.only(left: 20),
+                  child: Row(
                     children: [
-                      Text("Vai message"),
-                      Text("+221 77 622 65 93"),
-                    ],
-                  ),
-                ],
-              ),
-              Padding(
-                padding: const EdgeInsets.only(top: 45, bottom: 45),
-                child: Card(
-                  color: Colors.blue,
-                  shape: RoundedRectangleBorder(
-                    side: const BorderSide(color: Colors.blue, width: 1),
-                    borderRadius: BorderRadius.circular(10),
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsets.only(left: 20),
-                    child: Row(
-                      children: [
-                        Row(
+                      ClipOval(
+                        child: Container(
+                            color: const Color.fromARGB(255, 177, 219, 253),
+                            child: Padding(
+                              padding: const EdgeInsets.all(18),
+                              child: Image.asset(Assets.image.icon.path),
+                            )),
+                      ),
+                      Padding(
+                        padding: const EdgeInsets.only(
+                            top: 25, bottom: 25, left: 20),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            ClipOval(
-                              child: Container(
-                                color: Colors.white,
-                                child: Padding(
-                                  padding: const EdgeInsets.all(18),
-                                  child: Image.asset(Assets.image.icon.path),
-                                )),
-                            ),
-                            Padding(
-                              padding: const EdgeInsets.only(top: 30, bottom: 30),
-                              child: const Column(
-                                children: [
-                                  Text("Vai Email",
-                                      style: TextStyle(color: Colors.white)),
-                                  Padding(
-                                    padding: EdgeInsets.only(left: 20),
-                                    child: Text("njureel@gmail.com",
-                                        style: TextStyle(color: Colors.white)),
-                                  ),
-                                ],
-                              ),
+                            Text(context.l10n.numero),
+                            const Padding(
+                              padding: EdgeInsets.only(left: 0),
+                              child: Text("+221 77 622 65 93"),
                             ),
                           ],
                         ),
-                      ],
-                    ),
+                      ),
+                    ],
                   ),
                 ),
               ),
-              
-                ButtonReutilisable(
-          text: "Envoyer",
-          onPressed: () {
-            Navigator.pushReplacement(
-              context,
-              MaterialPageRoute(builder: (context) => const Login_Page()),
-            );
-          },
-          backgroundColor: Colors.blue,
-          textColor: Colors.white,
-          borderRadius: 25,
-        ),
-            ],
-          ),
+            ),
+            Padding(
+              padding: const EdgeInsets.only(top: 15, bottom: 35),
+              child: Card(
+                color: Colors.blue,
+                shape: RoundedRectangleBorder(
+                  side: const BorderSide(color: Colors.white, width: 1),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Padding(
+                  padding: const EdgeInsets.only(left: 20),
+                  child: Row(
+                    children: [
+                      ClipOval(
+                        child: Container(
+                            color: Colors.white,
+                            child: Padding(
+                              padding: const EdgeInsets.all(18),
+                              child: Image.asset(Assets.image.icon.path),
+                            )),
+                      ),
+                      Padding(
+                        padding: const EdgeInsets.only(
+                            top: 25, bottom: 25, left: 20),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(context.l10n.mdpVerify,
+                                style: const TextStyle(color: Colors.white)),
+                            const Padding(
+                              padding: EdgeInsets.only(left: 0),
+                              child: Text("njureel@gmail.com",
+                                  style: TextStyle(color: Colors.white)),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+            ButtonReutilisable(
+              text: "Envoyer",
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const Mdpverifie()),
+                );
+              },
+              backgroundColor: Colors.blue,
+              textColor: Colors.white,
+              borderRadius: 25,
+            ),
+          ],
         ),
       ),
     );

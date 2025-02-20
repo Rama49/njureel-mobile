@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/pages/mdp/view/Mdp_Page.dart';
+import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 
 class Login_Page extends StatelessWidget {
   const Login_Page({super.key});
@@ -9,6 +10,7 @@ class Login_Page extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        backgroundColor: const Color.fromARGB(255, 246, 241, 243),
         elevation: 0,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back, color: Colors.black),
@@ -30,9 +32,10 @@ class Login_Page extends StatelessWidget {
             children: [
               const SizedBox(height: 20),
               Center(
-                child: Image.asset(Assets.image.loginPhoto.path,
-                    height: 200,
-                  ),
+                child: Image.asset(
+                  Assets.image.loginPhoto.path,
+                  height: 200,
+                ),
               ),
               const SizedBox(height: 20),
               const Text(
@@ -53,7 +56,7 @@ class Login_Page extends StatelessWidget {
                     borderRadius: BorderRadius.circular(8),
                     borderSide: const BorderSide(color: Colors.grey),
                   ),
-                  prefixIcon: const Icon(Icons.email),
+                  prefixIcon: const Icon(Icons.person),
                 ),
                 keyboardType: TextInputType.emailAddress,
               ),
@@ -78,27 +81,14 @@ class Login_Page extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 30),
-              Container(
-                width: 330,
-                height: 60,
-                child: ElevatedButton(
-                  onPressed: () {
-                    // Ajoutez ici la logique de ce qui se passe lorsque le bouton est pressé
-                  },
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.blue,
-                    foregroundColor: Colors.white,
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 30, vertical: 15),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(20),
-                    ),
-                  ),
-                  child: const Text(
-                    'Se Connecter',
-                    style: TextStyle(fontSize: 18, color: Colors.white),
-                  ),
-                ),
+              ButtonReutilisable(
+                text: "Se connecter",
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const Login_Page()),
+                  );
+                },
               ),
               Padding(
                 padding: const EdgeInsets.only(bottom: 20, top: 20),
@@ -108,7 +98,7 @@ class Login_Page extends StatelessWidget {
                     children: [
                       GestureDetector(
                         onTap: () {
-                          Navigator.pushReplacement(
+                          Navigator.push(
                             context,
                             MaterialPageRoute(
                               builder: (context) => const Mdp_Page(),
@@ -139,7 +129,7 @@ class Login_Page extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(left: 29, right: 29),
                     child: Image.asset(
-                      "../../assets/google.png",
+                      Assets.image.google.path,
                       width: 35,
                     ),
                   ),
