@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/pages/mdp/view/Mdp_Page.dart';
+import 'package:njureel/pages/welcome/view/Welcome.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 
 class Login_Page extends StatelessWidget {
@@ -86,7 +87,7 @@ class Login_Page extends StatelessWidget {
                 onPressed: () {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (context) => const Login_Page()),
+                    MaterialPageRoute(builder: (context) => const Welcome()),
                   );
                 },
               ),

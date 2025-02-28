@@ -84,7 +84,7 @@ class Mdp_Page extends StatelessWidget {
               ),
             ),
             Padding(
-              padding: const EdgeInsets.only(top: 15, bottom: 35),
+              padding: const EdgeInsets.only(top: 0, bottom: 35),
               child: Card(
                 color: Colors.blue,
                 shape: RoundedRectangleBorder(

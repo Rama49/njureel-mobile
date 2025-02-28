@@ -71,15 +71,13 @@ class Createpassword extends StatelessWidget {
                   context: context,
                   builder: (BuildContext context) {
                     return AlertDialog(
-                      contentPadding:
-                          EdgeInsets.zero, 
+                      contentPadding: EdgeInsets.zero,
                       content: Column(
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           SizedBox(height: 100),
                           Image.asset(Assets.image.successful.path),
-                                                    SizedBox(height: 40),
-
+                          SizedBox(height: 40),
                           Padding(
                             padding: const EdgeInsets.all(16.0),
                             child: Text(
@@ -92,19 +90,22 @@ class Createpassword extends StatelessWidget {
                           SizedBox(height: 10),
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 20),
-                            child: Text(context.l10n.textCongrat, style: TextStyle(fontSize: 19),),
+                            child: Text(
+                              context.l10n.textCongrat,
+                              style: TextStyle(fontSize: 19),
+                            ),
                           ),
                           SizedBox(height: 20),
                           Padding(
-                            padding: const EdgeInsets.only(right: 20, left:20 , bottom: 50),
+                            padding: const EdgeInsets.only(
+                                right: 20, left: 20, bottom: 50),
                             child: ButtonReutilisable(
                               text: context.l10n.save,
                               onPressed: () {
                                 Navigator.push(
                                   context,
                                   MaterialPageRoute(
-                                      builder: (context) =>
-                                           Profil()),
+                                      builder: (context) => Profil()),
                                 );
                               },
                             ),

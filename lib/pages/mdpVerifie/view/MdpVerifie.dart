@@ -29,13 +29,13 @@ class Mdpverifie extends StatelessWidget {
       body: Column(
         children: [
           Padding(
-            padding: const EdgeInsets.symmetric(vertical: 50),
+            padding: const EdgeInsets.symmetric(vertical: 20),
             child: Image.asset(Assets.image.enveloppe.path),
           ),
           Text(context.l10n.mdpSent, style: TextStyle(fontSize: 20)),
           Text("njureel@gmail.com", style: TextStyle(color: Colors.blue, fontSize: 20)),
           Padding(
-            padding: const EdgeInsets.symmetric(vertical: 40),
+            padding: const EdgeInsets.symmetric(vertical: 20),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [

@@ -1,6 +1,16 @@
 import 'package:flutter/material.dart';
 
 class ButtonReutilisable extends StatelessWidget {
+  const ButtonReutilisable({
+    required this.text,
+    required this.onPressed,
+    super.key,
+    this.backgroundColor = Colors.blue,
+    this.textColor = Colors.white,
+    this.width = 330,
+    this.height = 60,
+    this.borderRadius = 20,
+  });
   final String text;
   final VoidCallback onPressed;
   final Color backgroundColor;
@@ -9,20 +19,9 @@ class ButtonReutilisable extends StatelessWidget {
   final double height;
   final double borderRadius;
 
-  const ButtonReutilisable({
-    Key? key,
-    required this.text,
-    required this.onPressed,
-    this.backgroundColor = Colors.blue,
-    this.textColor = Colors.white,
-    this.width = 330,
-    this.height = 60,
-    this.borderRadius = 20,
-  }) : super(key: key);
-
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return SizedBox(
       width: width,
       height: height,
       child: ElevatedButton(

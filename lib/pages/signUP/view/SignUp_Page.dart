@@ -86,7 +86,7 @@ class SignUp_Page extends StatelessWidget {
                 onPressed: () {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (context) => const SignUp_Page()),
+                    MaterialPageRoute(builder: (context) => const Login_Page()),
                   );
                 },
               ),

@@ -43,11 +43,104 @@ class $AssetsImageGen {
   /// File path: assets/enveloppe.png
   AssetGenImage get enveloppe => const AssetGenImage('assets/enveloppe.png');
 
-/// File path: assets/succes.png
+  /// File path: assets/succes.png
   AssetGenImage get succes => const AssetGenImage('assets/succes.png');
 
   /// File path: assets/successful.png
   AssetGenImage get successful => const AssetGenImage('assets/successfull.png');
+
+  /// File path: assets/person.png
+  AssetGenImage get person => const AssetGenImage('assets/person.png');
+
+  /// File path: assets/doctor.png
+  AssetGenImage get doctor => const AssetGenImage('assets/doctor.png');
+
+  /// File path: assets/bacground.png
+  AssetGenImage get bacground => const AssetGenImage('assets/BG.png');
+
+ /// File path: assets/medecin.png
+  AssetGenImage get medecin => const AssetGenImage('assets/medecin.png');
+
+ /// File path: assets/pharmacie.png
+  AssetGenImage get pharmacie => const AssetGenImage('assets/pharmacie.png');
+
+ /// File path: assets/hospital.png
+  AssetGenImage get hospital => const AssetGenImage('assets/hospital.png');
+
+ /// File path: assets/bacground.png
+  AssetGenImage get more => const AssetGenImage('assets/more.png');
+
+/// File path: assets/doctor1.png
+  AssetGenImage get doctor1 => const AssetGenImage('assets/doctor1.png');
+
+/// File path: assets/doctor2.png
+  AssetGenImage get doctor2 => const AssetGenImage('assets/doctor2.png');
+
+/// File path: assets/star.png
+  AssetGenImage get star => const AssetGenImage('assets/Star.png');
+
+/// File path: assets/specialiste1.png
+  AssetGenImage get specialiste1 => const AssetGenImage('assets/specialiste1.png');
+
+/// File path: assets/specialiste2.png
+  AssetGenImage get specialiste2 => const AssetGenImage('assets/specialiste2.png');
+
+/// File path: assets/star.png
+  AssetGenImage get specialiste3 => const AssetGenImage('assets/specialiste3.png');
+
+/// File path: assets/vector.png
+  AssetGenImage get vector => const AssetGenImage('assets/Vector.png');
+
+/// File path: assets/medicament.png
+  AssetGenImage get medicament => const AssetGenImage('assets/medicament.png');
+
+/// File path: assets/plus.png
+  AssetGenImage get plus => const AssetGenImage('assets/plus.png');
+
+/// File path: assets/horloge.png
+  AssetGenImage get horloge => const AssetGenImage('assets/horloge.png');
+
+/// File path: assets/oxygen.png
+  AssetGenImage get oxygen => const AssetGenImage('assets/oxygen.png');
+
+/// File path: assets/ambulance.png
+  AssetGenImage get ambulance => const AssetGenImage('assets/ambulance.png');
+
+/// File path: assets/star.png
+  AssetGenImage get plusbleu => const AssetGenImage('assets/plusbleu.png');
+
+/// File path: assets/cardio.png
+  AssetGenImage get cardio => const AssetGenImage('assets/cardio.png');
+
+/// File path: assets/endocrinology.png
+  AssetGenImage get endocrinology => const AssetGenImage('assets/endocrinology.png');
+
+/// File path: assets/kidney.png
+  AssetGenImage get kidney => const AssetGenImage('assets/kidney.png');
+
+/// File path: assets/neurologist.png
+  AssetGenImage get neurologist => const AssetGenImage('assets/neurologist.png');
+
+/// File path: assets/radiologist.png
+  AssetGenImage get radiologist => const AssetGenImage('assets/radiologist.png');
+
+/// File path: assets/pathologist.png
+  AssetGenImage get pathologist => const AssetGenImage('assets/pathologist.png');
+
+/// File path: assets/spots.png
+  AssetGenImage get spots => const AssetGenImage('assets/spots.png');
+
+/// File path: assets/thyroid.png
+  AssetGenImage get thyroid => const AssetGenImage('assets/thyroid.png');
+
+/// File path: assets/oncologist.png
+  AssetGenImage get oncologist => const AssetGenImage('assets/oncologist.png');
+
+/// File path: assets/liver.png
+  AssetGenImage get liver => const AssetGenImage('assets/liver.png');
+
+/// File path: assets/starNoir.png
+  AssetGenImage get starNoir => const AssetGenImage('assets/starNoir.png');
 
   /// List of all assets
   List<AssetGenImage> get values => [
@@ -61,7 +154,37 @@ class $AssetsImageGen {
         loginPhoto,
         enveloppe,
         succes,
-        successful
+        successful,
+        person,
+        doctor,
+        bacground,
+        medecin,
+        pharmacie,
+        hospital,
+        more,
+        doctor1,
+        doctor2,
+        specialiste1,
+        specialiste2,
+        specialiste3,
+        vector,
+        medicament,
+        plus,
+        horloge,
+        oxygen,
+        ambulance,
+        plusbleu,
+        cardio,
+        endocrinology,
+        kidney,
+        neurologist,
+        radiologist,
+        pathologist,
+        spots,
+        thyroid,
+        oncologist,
+        liver,
+        starNoir
       ];
 }
 

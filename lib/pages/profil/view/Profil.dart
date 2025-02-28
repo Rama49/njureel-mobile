@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
+import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
+import 'package:njureel/pages/welcome/view/Welcome.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 import 'package:njureel/reutilisable/input/InputReutilisable.dart';
 
@@ -29,31 +31,30 @@ class Profil extends StatelessWidget {
       ),
       body: Column(
         children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(vertical: 0),
-            child: ClipOval(
-              child: Container(
-                  color: const Color.fromARGB(255, 222, 220, 220),
-                  child: Icon(
-                    Icons.person,
-                    size: 100,
-                    color: const Color.fromARGB(255, 187, 185, 185),
-                  )),
-            ),
+          ClipOval(
+            child: Container(
+                color: const Color.fromARGB(255, 222, 220, 220),
+                child: Icon(
+                  Icons.person,
+                  size: 80,
+                  color: const Color.fromARGB(255, 187, 185, 185),
+                )),
           ),
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
+            padding: const EdgeInsets.only(left: 20, right: 20, bottom: 10),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(context.l10n.name,
                     style: TextStyle(fontWeight: FontWeight.bold)),
-                SizedBox(height: 10),
-                InputReutilisable(
-                  labelText: context.l10n.name,
-                  prefixIcon: Icons.person,
-                  keyboardType: TextInputType.text,
-                )
+                SizedBox(height: 3),
+                Container(
+                    height: 40,
+                    child: InputReutilisable(
+                      labelText: context.l10n.name,
+                      prefixIcon: Icons.person,
+                      keyboardType: TextInputType.text,
+                    )),
               ],
             ),
           ),
@@ -64,11 +65,14 @@ class Profil extends StatelessWidget {
               children: [
                 Text(context.l10n.username,
                     style: TextStyle(fontWeight: FontWeight.bold)),
-                SizedBox(height: 10),
-                InputReutilisable(
-                  labelText: context.l10n.username,
-                  prefixIcon: Icons.person,
-                  keyboardType: TextInputType.text,
+                SizedBox(height: 3),
+                Container(
+                  height: 40,
+                  child: InputReutilisable(
+                    labelText: context.l10n.username,
+                    prefixIcon: Icons.person,
+                    keyboardType: TextInputType.text,
+                  ),
                 )
               ],
             ),
@@ -80,11 +84,14 @@ class Profil extends StatelessWidget {
               children: [
                 Text(context.l10n.emailAdresse,
                     style: TextStyle(fontWeight: FontWeight.bold)),
-                SizedBox(height: 10),
-                InputReutilisable(
-                  labelText: context.l10n.emailAdresse,
-                  prefixIcon: Icons.email,
-                  keyboardType: TextInputType.text,
+                SizedBox(height: 3),
+                Container(
+                  height: 40,
+                  child: InputReutilisable(
+                    labelText: context.l10n.emailAdresse,
+                    prefixIcon: Icons.email,
+                    keyboardType: TextInputType.text,
+                  ),
                 )
               ],
             ),
@@ -96,16 +103,18 @@ class Profil extends StatelessWidget {
               children: [
                 Text(context.l10n.phoneNumber,
                     style: TextStyle(fontWeight: FontWeight.bold)),
-                SizedBox(height: 10),
-                InputReutilisable(
-                  labelText: context.l10n.phoneNumber,
-                  prefixIcon: Icons.phone,
-                  keyboardType: TextInputType.text,
+                SizedBox(height: 3),
+                Container(
+                  height: 40,
+                  child: InputReutilisable(
+                    labelText: context.l10n.phoneNumber,
+                    prefixIcon: Icons.phone,
+                    keyboardType: TextInputType.text,
+                  ),
                 )
               ],
             ),
           ),
-          
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
             child: Column(
@@ -113,59 +122,109 @@ class Profil extends StatelessWidget {
               children: [
                 Text(context.l10n.birth,
                     style: TextStyle(fontWeight: FontWeight.bold)),
-                SizedBox(height: 10),
-                InputReutilisable(
-                  labelText: context.l10n.birth,
-                  prefixIcon: Icons.calendar_month,
-                  keyboardType: TextInputType.text,
+                SizedBox(height: 3),
+                Container(
+                  height: 40,
+                  child: InputReutilisable(
+                    labelText: context.l10n.birth,
+                    prefixIcon: Icons.calendar_month,
+                    keyboardType: TextInputType.datetime,
+                  ),
                 )
               ],
             ),
           ),
-        
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
+            padding: const EdgeInsets.only(left: 20, right: 20, top: 10),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(context.l10n.gender,
                     style: const TextStyle(fontWeight: FontWeight.bold)),
-                const SizedBox(height: 10),
-                DropdownButtonFormField<String>(
-                  decoration: InputDecoration(
-                    labelText: context.l10n.gender,
-                    prefixIcon: const Icon(Icons.person),
-                    border: OutlineInputBorder(
-                      borderRadius: BorderRadius.circular(8),
+               const SizedBox(height: 3),
+                Container(
+                  height:45,
+                  child: DropdownButtonFormField<String>(
+                    decoration: InputDecoration(
+                      labelText: context.l10n.gender,
+                      prefixIcon: const Icon(Icons.person),
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(8),
+                      ),
                     ),
+                    items: [
+                      DropdownMenuItem(
+                        value: "Masculin",
+                        child: Text("Masculin"),
+                      ),
+                      DropdownMenuItem(
+                        value: "Féminin",
+                        child: Text("Féminin"),
+                      ),
+                    ],
+                    onChanged: (value) {
+                      selectedGender.value = value;
+                    },
+                    value: selectedGender.value,
                   ),
-                  items: [
-                    DropdownMenuItem(
-                      value: "Masculin",
-                      child: Text("Masculin"),
-                    ),
-                    DropdownMenuItem(
-                      value: "Féminin",
-                      child: Text("Féminin"),
-                    ),
-                  ],
-                  onChanged: (value) {
-                    selectedGender.value = value;
-                  },
-                  value: selectedGender.value,
                 ),
               ],
             ),
-          ),  SizedBox(height: 50),
+          ),
+          SizedBox(height: 20),
           ButtonReutilisable(
-            text: context.l10n.save,
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => Profil()),
-              );
-            },
-          )
+              text: context.l10n.save,
+              onPressed: () {
+                showDialog(
+                  context: context,
+                  builder: (BuildContext context) {
+                    return AlertDialog(
+                      contentPadding: EdgeInsets.zero,
+                      content: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          SizedBox(height: 100),
+                          Image.asset(Assets.image.successful.path),
+                          SizedBox(height: 40),
+                          Padding(
+                            padding: const EdgeInsets.all(16.0),
+                            child: Text(
+                              context.l10n.congrat,
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                  fontSize: 20, fontWeight: FontWeight.w900),
+                            ),
+                          ),
+                          SizedBox(height: 10),
+                          Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 20),
+                            child: Text(
+                              context.l10n.textCongrat,
+                              style: TextStyle(fontSize: 19),
+                            ),
+                          ),
+                          SizedBox(height: 20),
+                          Padding(
+                            padding: const EdgeInsets.only(
+                                right: 20, left: 20, bottom: 50),
+                            child: ButtonReutilisable(
+                              text: context.l10n.back,
+                              onPressed: () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                      builder: (context) => Welcome()),
+                                );
+                              },
+                            ),
+                          )
+                        ],
+                      ),
+                    );
+                  },
+                );
+              },
+            )
         ],
       ),
     );
