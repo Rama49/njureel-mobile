@@ -1,25 +1,29 @@
-import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 
-class DoctorDetail extends StatefulWidget {
-  @override
-  _DoctorDetailState createState() => _DoctorDetailState();
-}
 
-class _DoctorDetailState extends State<DoctorDetail> {
-  final Completer<GoogleMapController> _controller = Completer(); 
+class _MyAppState extends State<MyApp> {
+  GoogleMapController mapController;
+
+  final LatLng _center = const LatLng(45.521563, -122.677433);
+
+  void _onMapCreated(GoogleMapController controller) {
+    mapController = controller;
+  }
 
   @override
   Widget build(BuildContext context) {
-    return GoogleMap(
-        initialCameraPosition: CameraPosition(
-          target: LatLng(37.7749, -122.4194), // Coordonnées de San Francisco
-          zoom: 12,
+    return MaterialApp(
+      home:  GoogleMap(
+          onMapCreated: _onMapCreated,
+          options: GoogleMapOptions(
+            cameraPosition: CameraPosition(
+              target: _center,
+              zoom: 11.0,
+            ),
+          ),
         ),
-        onMapCreated: (GoogleMapController controller) {
-          _controller.complete(controller); 
-        },
-      );
+      
+    );
   }
 }
