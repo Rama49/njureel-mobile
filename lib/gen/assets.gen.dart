@@ -142,6 +142,22 @@ class $AssetsImageGen {
 /// File path: assets/starNoir.png
   AssetGenImage get starNoir => const AssetGenImage('assets/starNoir.png');
 
+  /// File path: assets/call.png
+  AssetGenImage get call => const AssetGenImage('assets/call.png');
+
+/// File path: assets/camera.png
+  AssetGenImage get camera => const AssetGenImage('assets/camera.png');
+
+/// File path: assets/massege.png
+  AssetGenImage get massege => const AssetGenImage('assets/massege.png');
+
+/// File path: assets/etoileR.png
+  AssetGenImage get etoileR => const AssetGenImage('assets/iconStarR.png');
+
+/// File path: assets/stroke.png
+  AssetGenImage get Stroke => const AssetGenImage('assets/Stroke.png');
+
+
   /// List of all assets
   List<AssetGenImage> get values => [
         illustration,
@@ -184,7 +200,12 @@ class $AssetsImageGen {
         thyroid,
         oncologist,
         liver,
-        starNoir
+        starNoir,
+        call,
+        camera,
+        massege,
+        etoileR,
+        Stroke
       ];
 }
 

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/gen/assets.gen.dart';
+import 'package:njureel/pages/doctorDetail/view/DoctorDetail.dart';
 import 'package:njureel/pages/welcome/view/Welcome.dart';
 import 'package:njureel/reutilisable/cardPhoto/CardPhoto.dart';
 
@@ -46,7 +47,7 @@ class Doctorcard extends StatelessWidget {
                                       context,
                                       MaterialPageRoute(
                                           builder: (context) =>
-                                              const Welcome()),
+                                              const DoctorDetail()),
                                     );
                                   },
                                   style: ElevatedButton.styleFrom(
