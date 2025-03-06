@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
 class Carousel extends StatefulWidget {
-  final String texto; 
+  final String texto;
   final String imagePath;
 
   const Carousel({
     Key? key,
     required this.texto,
-    required this.imagePath, 
+    required this.imagePath,
   }) : super(key: key);
 
   @override
@@ -15,37 +15,37 @@ class Carousel extends StatefulWidget {
 }
 
 class _CarouselState extends State<Carousel> {
-  bool _isSelected = false; 
+  bool _isSelected = false;
 
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
         setState(() {
-          _isSelected = !_isSelected; 
+          _isSelected = !_isSelected;
         });
       },
       child: Card(
-        color: _isSelected ? Colors.blue : Colors.white, 
-        child: Padding(
-          padding: const EdgeInsets.all(12.5),
-          child: Row(
-            children: [
-              Row(
-                children: [
-                  Image.asset(
-                    widget.imagePath, 
-                    color: _isSelected ? Colors.white : Colors.black, // Couleur de l'icône
+        color: _isSelected ? Colors.blue : Colors.white,
+        child: Center(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 3.6),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Image.asset(
+                  widget.imagePath,
+                  color: _isSelected ? Colors.white : Colors.black,
+                ),
+                SizedBox(width: 8.0),
+                Text(
+                  widget.texto,
+                  style: TextStyle(
+                    color: _isSelected ? Colors.white : Colors.black,
                   ),
-                  Text(
-                    widget.texto, 
-                    style: TextStyle(
-                      color: _isSelected ? Colors.white : Colors.black, // Couleur du texte
-                    ),
-                  ),
-                ],
-              ),
-            ],
+                ),
+              ],
+            ),
           ),
         ),
       ),

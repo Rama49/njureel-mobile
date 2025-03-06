@@ -8,296 +8,87 @@ class Cardiologist1 extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-        body: SingleChildScrollView(
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 20),
-        child: Column(
-          children: [
-            EnteteReutilisable(
-              icon: Icon(
-                Icons.arrow_back,
+    return 
+    Scaffold(
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 20,),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              EnteteReutilisable(
+                icon: Icon(Icons.arrow_back),
+                texte: context.l10n.cardiologie,
+                params: Icon(Icons.more_vert),
+                option1: 'menu1',
+                option2: 'menu2',
+                option3: 'menu3',
+                option4: 'menu4',
               ),
-              texte: context.l10n.cardiologie,
-              params: Icon(Icons.more_vert),
-              option1: 'menu1',
-              option2: 'menu2',
-              option3: 'menu3',
-              option4: 'menu4',
-            ),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Text(
-                  context.l10n.showing,
-                  style: TextStyle(fontSize: 17),
-                ),
-                Row(
-                  children: [
-                    Icon(
-                      Icons.settings,
-                      color: Colors.blue,
-                    ),
-                    Icon(
-                      Icons.settings,
-                      color: Colors.grey,
-                    )
-                  ],
-                )
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-            Row(
-              children: [
-                CardPhoto1(),
-                SizedBox(width: 10),
-                CardPhoto1(),
-              ],
-            ),
-            SizedBox(height: 15),
-          ],
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text(
+                    context.l10n.showing,
+                    style: TextStyle(fontSize: 17),
+                  ),
+                  Row(
+                    children: [
+                      Icon(Icons.settings, color: Colors.blue),
+                      Icon(Icons.settings, color: Colors.grey),
+                    ],
+                  ),
+                ],
+              ),
+              SizedBox(height: 15),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.center, 
+                children: [
+                  CardPhoto1(),
+                  SizedBox(width: 10),
+                  CardPhoto1(),
+                ],
+              ),
+              SizedBox(height: 15),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  CardPhoto1(),
+                  SizedBox(width: 10),
+                  CardPhoto1(),
+                ],
+              ),
+              SizedBox(height: 15),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  CardPhoto1(),
+                  SizedBox(width: 10),
+                  CardPhoto1(),
+                ],
+              ),
+              SizedBox(height: 15),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  CardPhoto1(),
+                  SizedBox(width: 10),
+                  CardPhoto1(),
+                ],
+              ),
+              SizedBox(height: 15),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  CardPhoto1(),
+                  SizedBox(width: 10),
+                  CardPhoto1(),
+                ],
+              ),
+              SizedBox(height: 15),
+            ],
+          ),
         ),
       ),
-    ));
-  }
+    ); }
 }

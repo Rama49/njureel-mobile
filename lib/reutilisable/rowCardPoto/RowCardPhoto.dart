@@ -24,8 +24,7 @@ class Rowcardphoto extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(0),
+      child: Center(
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -38,9 +37,12 @@ class Rowcardphoto extends StatelessWidget {
                     fontSize: 22,
                     fontWeight: FontWeight.bold),
                 SizedBox(height: 15),
-                const CustomText(
-                  text: "Dalal Jamm(neurospécialiste)",
-                  fontSize: 15,
+                Text(
+                  "Dalal Jamm(gynecologue)",
+                  softWrap: true,
+                  style: const TextStyle(fontSize: 15),
+                  overflow: TextOverflow.ellipsis,
+                  maxLines: 3,
                 ),
                 const SizedBox(height: 15),
                 Row(
@@ -52,8 +54,9 @@ class Rowcardphoto extends StatelessWidget {
                           fontSize: 15,
                           colore: colore,
                         )),
-                    Padding(
-                      padding: const EdgeInsets.only(left: 80),
+                    Align(
+                      alignment: Alignment.centerRight, // Aligner à droite
+
                       child: Row(
                         children: [
                           Image.asset(Assets.image.star.path),

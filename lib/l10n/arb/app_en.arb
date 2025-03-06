@@ -81,6 +81,14 @@
   "heure2": "03:30 PM",
   "heure3": "05:00 AM",
   "heure4": "08:00 AM",
-  "schedules": "Schedules"
+  "schedules": "Schedules",
+  "apointement": "Book appointment",
+  "confirm": "Book appointment with dortor Diagne confirm",
+  "rv":"18 feb, 2023 satuday",
+  "time":"Time",
+  "id":"Booking id",
+  "avance":"Pay advance",
+  "cancel":"Cancel"
+
 
 }

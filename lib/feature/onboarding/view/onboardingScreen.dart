@@ -8,8 +8,8 @@ class OnboardingScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: PageView(
+    return 
+      PageView(
         children: [
           OnboardingPage1(
             onTap: () {
@@ -42,7 +42,7 @@ class OnboardingScreen extends StatelessWidget {
             },
           )
         ],
-      ),
-    );
+      );
+    
   }
 }

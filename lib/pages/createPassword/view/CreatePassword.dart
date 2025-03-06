@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/pages/profil/view/Profil.dart';

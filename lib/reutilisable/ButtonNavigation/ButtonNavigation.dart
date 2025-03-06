@@ -24,7 +24,7 @@ class Buttonnavigation extends StatelessWidget {
         Text(
           leftText,
           style: leftTextStyle ??
-              TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
+              TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
         ),
         GestureDetector(
           onTap: onRightTap,

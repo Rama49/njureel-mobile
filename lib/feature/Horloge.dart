@@ -23,23 +23,27 @@ class _HorlogeState extends State<Horloge> {
           _isSelected = !_isSelected; 
         });
       },
-      child: Card(
-        color: _isSelected ? Colors.blue : Colors.white, 
-        child: Padding(
-          padding: const EdgeInsets.all(12.5),
-          child: Row(
-            children: [
-              Row(
-                children: [
-                  Text(
-                    widget.texto, 
-                    style: TextStyle(
-                      color: _isSelected ? Colors.white : Colors.black, // Couleur du texte
+      child: Container(
+        height: 46,
+        child: Card(
+          color: _isSelected ? Colors.blue : Colors.white, 
+          child: Padding(
+            padding: const EdgeInsets.all(12.5),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Row(
+                  children: [
+                    Text(
+                      widget.texto, 
+                      style: TextStyle(
+                        color: _isSelected ? Colors.white : Colors.black, // Couleur du texte
+                      ),
                     ),
-                  ),
-                ],
-              ),
-            ],
+                  ],
+                ),
+              ],
+            ),
           ),
         ),
       ),

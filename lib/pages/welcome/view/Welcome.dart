@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:njureel/DateTime.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/pages/cardiologist/view/Cardiologist.dart';
@@ -259,6 +260,7 @@ class Welcome extends StatelessWidget {
               ],
             ),
           ),
+          AppointmentPage()
         ],
       )),
       bottomNavigationBar: Container(

@@ -81,6 +81,12 @@
   "heure2": "13h00",
   "heure3": "05h00",
   "heure4": "08h00",
-  "schedules": "Horaires"
-
+  "schedules": "Horaires",
+  "apointement": "prendre rendez-vous",
+  "confirm": "prendre rendez-vous avec le Dr. diagne confirmer",
+  "rv":"18 février 2023 samedi",
+  "time":"Temps",
+  "id":"identifiant de réservation",
+  "avance":"Avance",
+  "cancel":"Annuler"
 }

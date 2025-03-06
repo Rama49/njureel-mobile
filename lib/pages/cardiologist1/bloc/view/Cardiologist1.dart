@@ -48,6 +48,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -56,6 +57,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -64,6 +66,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -72,6 +75,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -80,6 +84,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -88,6 +93,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -96,6 +102,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -104,6 +111,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -112,6 +120,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -120,6 +129,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -128,6 +138,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -136,6 +147,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -144,6 +156,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -152,6 +165,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -160,6 +174,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -168,6 +183,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -176,6 +192,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -184,6 +201,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -192,6 +210,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -200,6 +219,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -208,6 +228,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -216,6 +237,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -224,6 +246,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -232,6 +255,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -240,6 +264,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -248,6 +273,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -256,6 +282,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -264,6 +291,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),
@@ -272,6 +300,7 @@ class Cardiologist1 extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 CardPhoto1(),
                 SizedBox(width: 10),

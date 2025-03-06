@@ -27,7 +27,24 @@ class Cardiologist extends StatelessWidget {
             ),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [Text(context.l10n.showing,style: TextStyle(fontSize: 17), ), Row(children: [Icon(Icons.settings, color: Colors.blue,),Icon(Icons.settings, color: Colors.grey,)],)],
+              children: [
+                Text(
+                  context.l10n.showing,
+                  style: TextStyle(fontSize: 17),
+                ),
+                Row(
+                  children: [
+                    Icon(
+                      Icons.settings,
+                      color: Colors.blue,
+                    ),
+                    Icon(
+                      Icons.settings,
+                      color: Colors.grey,
+                    )
+                  ],
+                )
+              ],
             ),
             SizedBox(height: 15),
             Doctorcard(),
