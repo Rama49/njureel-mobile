@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:table_calendar/table_calendar.dart';
 
-class AppointmentPage extends StatefulWidget {
+class Calendar extends StatefulWidget {
   @override
-  _AppointmentPageState createState() => _AppointmentPageState();
+  _CalendarState createState() => _CalendarState();
 }
 
-class _AppointmentPageState extends State<AppointmentPage> {
+class _CalendarState extends State<Calendar> {
   DateTime _selectedDate = DateTime.now(); // Date sélectionnée
   DateTime _focusedDate = DateTime.now(); // Date actuelle affichée
 

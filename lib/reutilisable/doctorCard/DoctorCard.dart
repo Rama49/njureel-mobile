@@ -15,7 +15,7 @@ class Doctorcard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Container(
             color: const Color.fromARGB(255, 240, 235, 235),
@@ -80,9 +80,8 @@ class Doctorcard extends StatelessWidget {
                                     ),
                                     // Texte en haut
                                     Positioned(
-                                        top: 20, // Décalage par rapport au haut
-                                        left: 20,
-                                        right: 20,
+                                        top: 20, 
+                                        
                                         child: Row(
                                           mainAxisAlignment:
                                               MainAxisAlignment.spaceBetween,
@@ -266,7 +265,7 @@ class Doctorcard extends StatelessWidget {
                                               ),
                                             ),
 
-                                            AppointmentPage(),
+                                            Calendar(),
                                             Column(
                                               crossAxisAlignment:
                                                   CrossAxisAlignment.start,

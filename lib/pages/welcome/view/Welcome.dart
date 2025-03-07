@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/DateTime.dart';
+import 'package:njureel/feature/doctorMap/DoctorMap.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/pages/cardiologist/view/Cardiologist.dart';
 import 'package:njureel/pages/cardiologist1/bloc/view/Cardiologist1.dart';
-import 'package:njureel/pages/service/bloc/Service.dart';
+import 'package:njureel/pages/service/view/Service.dart';
 import 'package:njureel/pages/specialist/view/Specialist.dart';
 import 'package:njureel/pages/welcome/widget/Acceuil.dart';
 import 'package:njureel/pages/welcome/widget/Carousel.dart';
@@ -216,11 +217,10 @@ class Welcome extends StatelessWidget {
                   leftText: context.l10n.recently,
                   rightText: context.l10n.viewAll,
                   onRightTap: () {
-                    print("rrrraaaaaaaaaammmmaaaaaa");
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) => const Welcome(),
+                        builder: (context) => const DoctorMap(),
                       ),
                     );
                   },
@@ -260,7 +260,6 @@ class Welcome extends StatelessWidget {
               ],
             ),
           ),
-          AppointmentPage()
         ],
       )),
       bottomNavigationBar: Container(

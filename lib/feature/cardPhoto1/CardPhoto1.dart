@@ -5,6 +5,7 @@ import 'package:njureel/feature/Select.dart';
 import 'package:njureel/feature/rangeSlider.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
+import 'package:njureel/pages/search/Search.dart';
 import 'package:njureel/pages/welcome/widget/Carousel.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 import 'package:njureel/reutilisable/cardPhoto/CardPhoto.dart';
@@ -204,7 +205,7 @@ class CardPhoto1 extends StatelessWidget {
                                                         context,
                                                         MaterialPageRoute(
                                                             builder: (context) =>
-                                                                CardPhoto1()),
+                                                                Search()),
                                                       );
                                                     },
                                                   )

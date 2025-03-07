@@ -15,26 +15,27 @@ class Service extends StatelessWidget {
       child: Column(
         children: [
           EnteteReutilisable(
-              icon: Icon(
-                Icons.arrow_back,
-              ),
-              texte: context.l10n.service,
-              params: Icon(Icons.more_vert),
-              option1: 'menu1',
-              option2: 'menu2',
-              option3: 'menu3', 
-              option4: 'menu4',),
+            icon: Icon(
+              Icons.arrow_back,
+            ),
+            texte: context.l10n.service,
+            params: Icon(Icons.more_vert),
+            option1: 'menu1',
+            option2: 'menu2',
+            option3: 'menu3',
+            option4: 'menu4',
+          ),
           Row(
             children: [
               Container(
-                 width: 160,
+                width: 160,
                 height: 110,
                 child: CardReutilisable(
                     texto: context.l10n.doctor,
                     imagePath: Assets.image.vector.path),
               ),
-            Container(
-                 width: 160,
+              Container(
+                width: 160,
                 height: 110,
                 child: CardReutilisable(
                     texto: context.l10n.pharmacie,
@@ -46,14 +47,14 @@ class Service extends StatelessWidget {
           Row(
             children: [
               Container(
-                 width: 160,
+                width: 160,
                 height: 110,
                 child: CardReutilisable(
                     texto: context.l10n.hospital,
                     imagePath: Assets.image.plus.path),
               ),
               Container(
-                 width: 160,
+                width: 160,
                 height: 110,
                 child: CardReutilisable(
                     texto: context.l10n.reminder,
@@ -61,19 +62,18 @@ class Service extends StatelessWidget {
               ),
             ],
           ),
-                    SizedBox(height: 10),
-
+          SizedBox(height: 10),
           Row(
             children: [
-             Container(
-              width: 160,
+              Container(
+                width: 160,
                 height: 110,
                 child: CardReutilisable(
                     texto: context.l10n.oxygen,
                     imagePath: Assets.image.oxygen.path),
               ),
-      Container(
-               width: 160,
+              Container(
+                width: 160,
                 height: 110,
                 child: CardReutilisable(
                     texto: context.l10n.ambulance,
@@ -81,19 +81,18 @@ class Service extends StatelessWidget {
               ),
             ],
           ),
-                    SizedBox(height: 10),
-
-           Row(
-             children: [
-               Container(
-                  width: 160,
+          SizedBox(height: 10),
+          Row(
+            children: [
+              Container(
+                width: 160,
                 height: 110,
-                    child: CardReutilisable(
-                        texto: context.l10n.upcoming,
-                        imagePath: Assets.image.plusbleu.path),
-                  ),
-             ],
-           ),
+                child: CardReutilisable(
+                    texto: context.l10n.upcoming,
+                    imagePath: Assets.image.plusbleu.path),
+              ),
+            ],
+          ),
         ],
       ),
     ));

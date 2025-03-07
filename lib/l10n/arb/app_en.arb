@@ -88,7 +88,12 @@
   "time":"Time",
   "id":"Booking id",
   "avance":"Pay advance",
-  "cancel":"Cancel"
+  "cancel":"Cancel",
+  "review":"Review",
+  "day":"1 day ago",
+  "doc":"Dr.Muhammad is rally a nice Doctor. He is very carreful & responsable",
+  "favoris": "Favorite",
+  "search":"Search"
 
 
 }

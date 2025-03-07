@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
+import 'package:njureel/DateTime.dart';
 import 'package:njureel/feature/Horloge.dart';
 import 'package:njureel/feature/Select.dart';
 import 'package:njureel/feature/cardPhoto1/CardPhoto1.dart';
@@ -10,6 +11,7 @@ import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/pages/welcome/widget/Carousel.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 import 'package:njureel/reutilisable/cardPhoto/CardPhoto.dart';
+import 'package:njureel/reutilisable/doctorCard/DoctorCard.dart';
 
 class DoctorDetail extends StatelessWidget {
   const DoctorDetail({super.key});
@@ -52,6 +54,7 @@ class DoctorDetail extends StatelessWidget {
                 children: [
                   ElevatedButton(
                     onPressed: () {
+                      
                       showModalBottomSheet(
                         context: context,
                         isScrollControlled: true,
@@ -59,211 +62,468 @@ class DoctorDetail extends StatelessWidget {
                         builder: (context) {
                           return Stack(
                             children: [
-                              // Effet de flou sur le fond
-                              // BackdropFilter(
-                              //   filter: ImageFilter.blur(sigmaX: 5, sigmaY: 5),
-                              //   child: Container(
-                              //     color: Colors.black.withOpacity(0.2),
-                              //   ),
-                              // ),
-                              // L'image en haut, en dehors de la zone du contenu de la modale
-                              Stack(
-                                children: [
-                                  Container(
-                                    color: Colors.blue,
-                                    child: Column(
-                                      children: [
-                                        Container(
-                                          height: 250,
-                                          decoration: BoxDecoration(
-                                            image: DecorationImage(
-                                              image: AssetImage(imagePath),
-                                              fit: BoxFit.cover,
-                                            ),
+                              // Image avec texte
+                              Container(
+                                height: 300,
+                                child: Stack(
+                                  children: [
+                                    // Couleur de fond bleu
+                                    Container(
+                                      decoration: BoxDecoration(
+                                        color: Colors
+                                            .blue, // Couleur de fond bleue
+                                      ),
+                                    ),
+                                    // Image en superposition
+                                    Padding(
+                                      padding: const EdgeInsets.only(top: 20),
+                                      child: Container(
+                                        decoration: BoxDecoration(
+                                          image: DecorationImage(
+                                            image: AssetImage(imagePath),
+                                            fit: BoxFit.cover,
                                           ),
                                         ),
-                                      ],
-                                    ),
-                                  ),
-                                  Positioned(
-                                    top: 0,
-                                    left: 0,
-                                    right: 0,
-                                    child: Text(
-                                      "Votre texte ici",
-                                      style: TextStyle(
-                                        color: Colors.white,
-                                        fontSize: 20,
-                                        fontWeight: FontWeight.bold,
                                       ),
-                                      textAlign: TextAlign.center,
                                     ),
-                                  ),
-                                ],
+                                    // Texte en haut
+                                    Positioned(
+                                        top: 20, // Décalage par rapport au haut
+                                        left: 20,
+                                        right: 20,
+                                        child: Row(
+                                          mainAxisAlignment:
+                                              MainAxisAlignment.spaceBetween,
+                                          children: [
+                                            GestureDetector(
+                                                onTap: () {
+                                                  Navigator.pop(context);
+                                                },
+                                                child: const Icon(
+                                                  Icons.arrow_back,
+                                                  color: Colors.white,
+                                                )),
+                                            Image.asset(
+                                              Assets.image.Stroke.path,
+                                              color: Colors.white,
+                                            )
+                                          ],
+                                        )),
+                                  ],
+                                ),
                               ),
                               // Contenu de la modale
                               DraggableScrollableSheet(
-                                initialChildSize: 0.8,
-                                minChildSize: 0.8,
+                                initialChildSize: 0.7,
+                                minChildSize: 0.7,
                                 builder: (context, scrollController) {
                                   return Container(
-                                    decoration: BoxDecoration(
-                                      color: Colors.red,
+                                    decoration: const BoxDecoration(
+                                      color: Colors.white,
                                       borderRadius: BorderRadius.only(
-                                        topLeft: Radius.circular(20),
-                                        topRight: Radius.circular(20),
+                                        topLeft: Radius.circular(40),
+                                        topRight: Radius.circular(40),
                                       ),
                                     ),
-                                    child: Padding(
-                                      padding: const EdgeInsets.symmetric(
-                                          horizontal: 20),
-                                      child: Column(
-                                        children: [
-                                          Padding(
-                                            padding: const EdgeInsets.symmetric(
-                                                vertical: 20),
-                                            child: Row(
+                                    child: SingleChildScrollView(
+                                      child: Padding(
+                                        padding: const EdgeInsets.symmetric(
+                                            horizontal: 20),
+                                        child: Column(
+                                          children: [
+                                            Row(
+                                              mainAxisAlignment:
+                                                  MainAxisAlignment.center,
                                               children: [
-                                                GestureDetector(
-                                                    onTap: () {
-                                                      Navigator.pop(context);
-                                                    },
-                                                    child: const Icon(
-                                                        Icons.arrow_back)),
+                                                Card(
+                                                  color: Colors.white,
+                                                  child: Padding(
+                                                    padding:
+                                                        const EdgeInsets.all(
+                                                            16),
+                                                    child: Image.asset(
+                                                        Assets.image.call.path),
+                                                  ),
+                                                ),
                                                 Padding(
-                                                  padding:
-                                                      const EdgeInsets.only(
-                                                          left: 120),
-                                                  child: Text(
-                                                    context.l10n.filter,
-                                                    style: const TextStyle(
-                                                      fontSize: 25,
-                                                      fontWeight:
-                                                          FontWeight.bold,
+                                                  padding: const EdgeInsets
+                                                      .symmetric(
+                                                      horizontal: 15,
+                                                      vertical: 5),
+                                                  child: Card(
+                                                    color: Colors.white,
+                                                    child: Padding(
+                                                      padding:
+                                                          const EdgeInsets.all(
+                                                              15),
+                                                      child: Image.asset(Assets
+                                                          .image.camera.path),
                                                     ),
                                                   ),
                                                 ),
+                                                Card(
+                                                  color: Colors.white,
+                                                  child: Padding(
+                                                    padding:
+                                                        const EdgeInsets.all(
+                                                            15),
+                                                    child: Image.asset(Assets
+                                                        .image.massege.path),
+                                                  ),
+                                                )
                                               ],
                                             ),
-                                          ),
-                                          Row(
-                                            children: [
-                                              Container(
-                                                width: 152,
-                                                height: 50,
-                                                child: ButtonReutilisable(
-                                                  text: context.l10n.online,
-                                                  onPressed: () {
-                                                    Navigator.pop(context);
-                                                  },
-                                                ),
-                                              ),
-                                              SizedBox(width: 5),
-                                              Container(
-                                                width: 152,
-                                                height: 50,
-                                                child: ButtonReutilisable(
-                                                  backgroundColor:
-                                                      const Color.fromARGB(
-                                                          255, 224, 224, 224),
-                                                  text: context.l10n.offline,
-                                                  textColor: Colors.black,
-                                                  onPressed: () {
-                                                    Navigator.pop(context);
-                                                  },
-                                                ),
-                                              ),
-                                            ],
-                                          ),
-                                          Expanded(
-                                              child: Column(
-                                            crossAxisAlignment:
-                                                CrossAxisAlignment.start,
-                                            children: [
-                                              PriceRangeSlider(),
-                                              Select(),
-                                              SizedBox(height: 15),
-                                              Text(context.l10n.schedules,
-                                                  style: const TextStyle(
+                                            Column(
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.start,
+                                              children: [
+                                                const Text(
+                                                  'Dr.Diagne',
+                                                  style: TextStyle(
+                                                      fontSize: 20,
                                                       fontWeight:
-                                                          FontWeight.bold,
-                                                      fontSize: 22)),
-                                              Row(
-                                                children: [
-                                                  Container(
-                                                      width: 100,
-                                                      child: Horloge(
-                                                        texto:
-                                                            context.l10n.heure,
-                                                      )),
-                                                  SizedBox(width: 10),
-                                                  Container(
-                                                      width: 100,
-                                                      child: Horloge(
-                                                          texto: context
-                                                              .l10n.heure1)),
-                                                  SizedBox(width: 10),
-                                                  Container(
-                                                      width: 100,
-                                                      child: Horloge(
-                                                          texto: context
-                                                              .l10n.heure2)),
-                                                ],
+                                                          FontWeight.bold),
+                                                ),
+                                                Row(
+                                                  mainAxisAlignment:
+                                                      MainAxisAlignment
+                                                          .spaceBetween,
+                                                  children: [
+                                                    Column(
+                                                      children: [
+                                                        Text(context
+                                                            .l10n.neurologist),
+                                                        Text("General Hospital")
+                                                      ],
+                                                    ),
+                                                    Row(
+                                                      children: [
+                                                        Card(
+                                                            color: Colors.white,
+                                                            child: Padding(
+                                                              padding:
+                                                                  const EdgeInsets
+                                                                      .all(15),
+                                                              child: Image
+                                                                  .asset(Assets
+                                                                      .image
+                                                                      .etoileR
+                                                                      .path),
+                                                            )),
+                                                        Column(
+                                                          children: [
+                                                            Text(
+                                                              "4.5",
+                                                              style: TextStyle(
+                                                                  fontWeight:
+                                                                      FontWeight
+                                                                          .bold),
+                                                            ),
+                                                            Text("Rating")
+                                                          ],
+                                                        )
+                                                      ],
+                                                    )
+                                                  ],
+                                                ),
+                                              ],
+                                            ),
+                                            Card(
+                                              color: Colors.white,
+                                              child: Padding(
+                                                padding:
+                                                    const EdgeInsets.symmetric(
+                                                        horizontal: 20,
+                                                        vertical: 5),
+                                                child: Row(
+                                                  mainAxisAlignment:
+                                                      MainAxisAlignment
+                                                          .spaceBetween,
+                                                  children: [
+                                                    Column(
+                                                      children: [
+                                                        const Text("Fees",
+                                                            style: TextStyle(
+                                                                fontSize: 25)),
+                                                        Text(
+                                                            context.l10n.heure1,
+                                                            style: TextStyle(
+                                                                fontSize: 25,
+                                                                color: Colors
+                                                                    .blue))
+                                                      ],
+                                                    ),
+                                                    Column(
+                                                      crossAxisAlignment:
+                                                          CrossAxisAlignment
+                                                              .start,
+                                                      children: [
+                                                        Text("Available time",
+                                                            style: TextStyle(
+                                                                fontSize: 20)),
+                                                        Text("09:00-10:00",
+                                                            style: TextStyle(
+                                                                fontSize: 25,
+                                                                fontWeight:
+                                                                    FontWeight
+                                                                        .bold))
+                                                      ],
+                                                    ),
+                                                  ],
+                                                ),
                                               ),
-                                              Row(
-                                                children: [
-                                                  Container(
-                                                      width: 100,
-                                                      child: Horloge(
+                                            ),
+
+                                            Calendar(),
+                                            Column(
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.start,
+                                              children: [
+                                                Text(context.l10n.schedules,
+                                                    style: const TextStyle(
+                                                        fontWeight:
+                                                            FontWeight.bold,
+                                                        fontSize: 22)),
+                                                Row(
+                                                  children: [
+                                                    Container(
+                                                        width: 100,
+                                                        child: Horloge(
                                                           texto: context
-                                                              .l10n.heure3)),
-                                                  SizedBox(width: 10),
-                                                  Container(
-                                                      width: 100,
-                                                      child: Horloge(
+                                                              .l10n.heure,
+                                                        )),
+                                                    SizedBox(width: 5),
+                                                    Container(
+                                                        width: 100,
+                                                        child: Horloge(
+                                                            texto: context
+                                                                .l10n.heure1)),
+                                                    SizedBox(width: 10),
+                                                    Container(
+                                                        width: 100,
+                                                        child: Horloge(
+                                                            texto: context
+                                                                .l10n.heure2)),
+                                                  ],
+                                                ),
+                                                Row(
+                                                  children: [
+                                                    Container(
+                                                        width: 100,
+                                                        child: Horloge(
                                                           texto: context
-                                                              .l10n.heure4)),
-                                                ],
-                                              ),
-                                              Row(
-                                                children: [
-                                                  Carousel(
-                                                      texto: "3.0",
-                                                      imagePath: Assets
-                                                          .image.starNoir.path),
-                                                  SizedBox(width: 10),
-                                                  Carousel(
-                                                      texto: "3.0",
-                                                      imagePath: Assets
-                                                          .image.starNoir.path),
-                                                  SizedBox(width: 10),
-                                                  Carousel(
-                                                      texto: "3.0",
-                                                      imagePath: Assets
-                                                          .image.starNoir.path),
-                                                  SizedBox(width: 10),
-                                                  Carousel(
-                                                      texto: "3.0",
-                                                      imagePath: Assets
-                                                          .image.starNoir.path),
-                                                ],
-                                              ),
-                                              SizedBox(height: 20),
-                                              ButtonReutilisable(
-                                                height: 46,
-                                                text: context.l10n.filter,
-                                                onPressed: () {
-                                                  Navigator.push(
-                                                    context,
-                                                    MaterialPageRoute(
-                                                        builder: (context) =>
-                                                            CardPhoto1()),
-                                                  );
-                                                },
-                                              )
-                                            ],
-                                          )),
-                                        ],
+                                                              .l10n.heure,
+                                                        )),
+                                                    SizedBox(width: 10),
+                                                    Container(
+                                                        width: 100,
+                                                        child: Horloge(
+                                                            texto: context
+                                                                .l10n.heure1)),
+                                                  ],
+                                                ),
+                                              ],
+                                            ),
+
+                                            ButtonReutilisable(
+                                              height: 45,
+                                              text: context.l10n.apointement,
+                                              onPressed: () {
+                                                showDialog(
+                                                  context: context,
+                                                  builder:
+                                                      (BuildContext context) {
+                                                    return AlertDialog(
+                                                      contentPadding:
+                                                          EdgeInsets.zero,
+                                                      content: Column(
+                                                        mainAxisSize:
+                                                            MainAxisSize.min,
+                                                        children: [
+                                                          SizedBox(height: 30),
+                                                          Image.asset(Assets
+                                                              .image
+                                                              .successful
+                                                              .path),
+                                                          SizedBox(height: 10),
+                                                          Padding(
+                                                            padding:
+                                                                const EdgeInsets
+                                                                    .all(16.0),
+                                                            child: Text(
+                                                              context
+                                                                  .l10n.congrat,
+                                                              textAlign:
+                                                                  TextAlign
+                                                                      .center,
+                                                              style: TextStyle(
+                                                                  fontSize: 24,
+                                                                  fontWeight:
+                                                                      FontWeight
+                                                                          .w900),
+                                                            ),
+                                                          ),
+                                                          SizedBox(height: 5),
+                                                          Padding(
+                                                              padding:
+                                                                  const EdgeInsets
+                                                                      .symmetric(
+                                                                      horizontal:
+                                                                          10),
+                                                              child: Column(
+                                                                children: [
+                                                                  Center(
+                                                                    child: Text(
+                                                                      context.l10n
+                                                                          .confirm,
+                                                                      style: TextStyle(
+                                                                          fontSize:
+                                                                              18, color: Colors.grey),
+                                                                    ),
+                                                                  ),
+                                                                  SizedBox(
+                                                                      height:
+                                                                          8),
+                                                                  Row(
+                                                                    mainAxisAlignment:
+                                                                        MainAxisAlignment
+                                                                            .spaceBetween,
+                                                                    children: [
+                                                                      Text(
+                                                                        context
+                                                                            .l10n
+                                                                            .id,
+                                                                        style: TextStyle(
+                                                                            fontSize:
+                                                                                17, color: Colors.grey),
+                                                                      ),
+                                                                      Text(
+                                                                        "#330546549",
+                                                                        style: TextStyle(
+                                                                            fontSize:
+                                                                                14,
+                                                                            fontWeight:
+                                                                                FontWeight.bold),
+                                                                      )
+                                                                    ],
+                                                                  ),
+                                                                  SizedBox(
+                                                                      height:
+                                                                          15),
+                                                                  Container(
+                                                                    height:
+                                                                        1, 
+                                                                    color: Colors
+                                                                        .grey, 
+                                                                    margin: EdgeInsets.symmetric(
+                                                                        vertical:
+                                                                            10), 
+                                                                  ),
+                                                                  Row(
+                                                                    mainAxisAlignment:
+                                                                        MainAxisAlignment
+                                                                            .spaceBetween,
+                                                                    children: [
+                                                                      Text(
+                                                                        "Date",
+                                                                        style: TextStyle(
+                                                                            fontSize:
+                                                                                18, color: Colors.grey),
+                                                                      ),
+                                                                      Text(
+                                                                        context
+                                                                            .l10n
+                                                                            .rv,
+                                                                        style: TextStyle(
+                                                                            fontSize:
+                                                                                18),
+                                                                      )
+                                                                    ],
+                                                                  ),
+                                                                  Container(
+                                                                    height:
+                                                                        1, 
+                                                                    color: Colors
+                                                                        .grey, 
+                                                                    margin: EdgeInsets.symmetric(
+                                                                        vertical:
+                                                                            10),
+                                                                  ),
+                                                                  SizedBox(height: 15),
+                                                                  Row(
+                                                                    mainAxisAlignment:
+                                                                        MainAxisAlignment
+                                                                            .spaceBetween,
+                                                                    children: [
+                                                                      Text(context
+                                                                          .l10n
+                                                                          .time, style: TextStyle(fontSize: 18, color: Colors.grey),),
+                                                                      Text(context
+                                                                          .l10n
+                                                                          .heure, style: TextStyle(fontSize: 18))
+                                                                    ],
+                                                                  ),
+                                                                ],
+                                                              )),
+                                                          Padding(
+                                                            padding:
+                                                                const EdgeInsets
+                                                                    .symmetric(
+                                                                    horizontal:
+                                                                        20, vertical: 10),
+                                                            child: Row(
+                                                              mainAxisAlignment:
+                                                                  MainAxisAlignment
+                                                                      .spaceBetween,
+                                                              children: [
+                                                                ButtonReutilisable(
+                                                                  backgroundColor:
+                                                                      const Color.fromARGB(255, 238, 226, 226),
+                                                                  width: 110,
+                                                                  height: 50,
+                                                                  borderRadius: 12,
+                                                                  text: context.l10n.cancel,
+                                                                  textColor: Colors.grey,
+                                                                  onPressed:
+                                                                      () {
+                                                                    Navigator
+                                                                        .push(
+                                                                      context,
+                                                                      MaterialPageRoute(
+                                                                          builder: (context) =>
+                                                                              Doctorcard()),
+                                                                    );
+                                                                  },
+                                                                ),
+                                                                ButtonReutilisable(
+                                                                 width: 110,
+                                                                  height: 50,
+                                                                  borderRadius: 12,
+                                                                  text: context.l10n.avance,
+                                                                  onPressed:
+                                                                      () {
+                                                                    Navigator
+                                                                        .push(
+                                                                      context,
+                                                                      MaterialPageRoute(
+                                                                          builder: (context) =>
+                                                                              Doctorcard()),
+                                                                    );
+                                                                  },
+                                                                )
+                                                              ],
+                                                            ),
+                                                          )
+                                                        ],
+                                                      ),
+                                                    );
+                                                  },
+                                                );
+                                              },
+                                            )
+                                            // DateTime(year),
+                                          ],
+                                        ),
                                       ),
                                     ),
                                   );
@@ -273,7 +533,8 @@ class DoctorDetail extends StatelessWidget {
                           );
                         },
                       );
-                    },
+                  
+                      },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: const Color.fromARGB(255, 210, 233, 251),
                       padding: const EdgeInsets.symmetric(

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
+import 'package:njureel/pages/favoris/Favoris.dart';
 import 'package:njureel/pages/login/view/login_Page.dart';
 import 'package:njureel/pages/mdp/view/Mdp_Page.dart';
 import 'package:njureel/pages/profil/view/Profil.dart';
-import 'package:njureel/pages/signUP/view/SignUp_Page.dart';
 import 'package:njureel/pages/welcome/view/Welcome.dart';
 
 class GNavBar extends StatelessWidget {
@@ -12,7 +12,7 @@ class GNavBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
+    // final colorScheme = Theme.of(context).colorScheme;
     return Padding(
       padding: const EdgeInsets.only(bottom: 20, right: 0),
       child: Row(
@@ -23,9 +23,8 @@ class GNavBar extends StatelessWidget {
             child: GNav(
               curve: Curves.linearToEaseOut,
               color: Colors.grey,
-              // tabBackgroundColor: Colors.blue,
-              activeColor: Colors.blue,
-              // tabBorderRadius: 20,
+              tabBackgroundColor: Colors.blue,
+              activeColor: Colors.white,
               padding: const EdgeInsets.all(18),
               iconSize: 25,
               onTabChange: (index) {
@@ -34,8 +33,7 @@ class GNavBar extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) =>
-                            Welcome(), // Redirige vers HomePage
+                        builder: (context) => const Welcome(),
                       ),
                     );
                     break;
@@ -43,8 +41,7 @@ class GNavBar extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) =>
-                            Login_Page(), // Redirige vers SearchPage
+                        builder: (context) => Favoris(),
                       ),
                     );
                     break;
@@ -52,8 +49,7 @@ class GNavBar extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) =>
-                            SignUp_Page(), // Redirige vers OpportunitiesPage
+                        builder: (context) => Favoris(),
                       ),
                     );
                     break;
@@ -61,8 +57,7 @@ class GNavBar extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) =>
-                            Mdp_Page(), // Redirige vers GroupsPage
+                        builder: (context) => Mdp_Page(),
                       ),
                     );
                     break;
@@ -70,8 +65,7 @@ class GNavBar extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) =>
-                            Profil(), // Redirige vers ChatsPage
+                        builder: (context) => Profil(),
                       ),
                     );
                     break;
@@ -82,25 +76,23 @@ class GNavBar extends StatelessWidget {
                   margin: EdgeInsets.only(left: 6, top: 4, bottom: 4),
                   gap: 4,
                   icon: Icons.home,
-                  // text: context.l10n.menuItemEstablishments,
                   textSize: 4,
                 ),
                 GButton(
                   margin: EdgeInsets.symmetric(horizontal: 3, vertical: 4),
                   gap: 4,
                   icon: Icons.favorite,
-                  // text: context.l10n.menuItemIndividuals,
                 ),
                 GButton(
                   margin: EdgeInsets.symmetric(horizontal: 3, vertical: 4),
                   gap: 4,
                   icon: Icons.add,
-                  // text: context.l10n.menuItemOpportunities,
                 ),
                 GButton(
                     margin: EdgeInsets.only(right: 6, top: 4, bottom: 4),
                     gap: 4,
-                    icon:Icons.shopping_bag // text: context.l10n.menuItemFollowed,
+                    icon: Icons
+                        .shopping_bag // text: context.l10n.menuItemFollowed,
                     ),
                 GButton(
                   margin: EdgeInsets.only(right: 6, top: 4, bottom: 4),

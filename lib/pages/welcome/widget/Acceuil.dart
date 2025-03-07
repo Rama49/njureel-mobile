@@ -1,8 +1,9 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
+import 'package:njureel/feature/doctorMap/DoctorMap.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
-import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
+import 'package:njureel/reutilisable/doctorCard/DoctorCard.dart';
 
 class Acceuil extends StatelessWidget {
   const Acceuil({super.key});
@@ -58,7 +59,7 @@ class Acceuil extends StatelessWidget {
                                   Navigator.push(
                                     context,
                                     MaterialPageRoute(
-                                        builder: (context) => const Acceuil()),
+                                        builder: (context) =>  DoctorMap()),
                                   );
                                 },
                                 style: ElevatedButton.styleFrom(
