@@ -3,6 +3,7 @@ import 'package:njureel/DateTime.dart';
 import 'package:njureel/feature/Horloge.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
+import 'package:njureel/pages/video/Video.dart';
 import 'package:njureel/reutilisable/ButtonNavigation/ButtonNavigation.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 import 'package:njureel/reutilisable/doctorCard/DoctorCard.dart';
@@ -400,7 +401,7 @@ SizedBox(height: 20),
                                                                       context,
                                                                       MaterialPageRoute(
                                                                           builder: (context) =>
-                                                                              Doctorcard()),
+                                                                              Video()),
                                                                     );
                                                                   },
                                                                 )

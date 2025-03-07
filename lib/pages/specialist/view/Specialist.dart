@@ -26,6 +26,7 @@ class Specialist extends StatelessWidget {
             option4: 'menu4',
           ),
           Row(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Container(
                 width: 160,
@@ -45,6 +46,7 @@ class Specialist extends StatelessWidget {
           ),
           SizedBox(height: 10),
           Row(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Container(
                 width: 160,
@@ -64,6 +66,7 @@ class Specialist extends StatelessWidget {
           ),
           SizedBox(height: 10),
           Row(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Container(
                 width: 160,
@@ -83,6 +86,7 @@ class Specialist extends StatelessWidget {
           ),
           SizedBox(height: 10),
           Row(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Container(
                 width: 160,
@@ -101,8 +105,8 @@ class Specialist extends StatelessWidget {
             ],
           ),
           SizedBox(height: 10),
-         
           Row(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Container(
                 width: 160,
@@ -120,7 +124,6 @@ class Specialist extends StatelessWidget {
               ),
             ],
           ),
-         
         ],
       ),
     ));

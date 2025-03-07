@@ -26,6 +26,7 @@ class Service extends StatelessWidget {
             option4: 'menu4',
           ),
           Row(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Container(
                 width: 160,
@@ -45,6 +46,8 @@ class Service extends StatelessWidget {
           ),
           SizedBox(height: 10),
           Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+
             children: [
               Container(
                 width: 160,
@@ -64,6 +67,8 @@ class Service extends StatelessWidget {
           ),
           SizedBox(height: 10),
           Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+
             children: [
               Container(
                 width: 160,
@@ -83,6 +88,8 @@ class Service extends StatelessWidget {
           ),
           SizedBox(height: 10),
           Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+
             children: [
               Container(
                 width: 160,
@@ -90,6 +97,11 @@ class Service extends StatelessWidget {
                 child: CardReutilisable(
                     texto: context.l10n.upcoming,
                     imagePath: Assets.image.plusbleu.path),
+              ),
+               Container(
+                width: 160,
+                height: 110,
+              
               ),
             ],
           ),

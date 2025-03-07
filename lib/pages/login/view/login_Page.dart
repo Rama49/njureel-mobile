@@ -82,14 +82,21 @@ class Login_Page extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 30),
-              ButtonReutilisable(
-                text: "Se connecter",
-                onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => const Welcome()),
-                  );
-                },
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  ButtonReutilisable(
+                    width: 300,
+                    text: "Se connecter",
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (context) => const Welcome()),
+                      );
+                    },
+                  ),
+                ],
               ),
               Padding(
                 padding: const EdgeInsets.only(bottom: 20, top: 20),
@@ -115,6 +122,7 @@ class Login_Page extends StatelessWidget {
                           ),
                         ),
                       ),
+                      SizedBox(width: 5),
                       const Text(
                         "ou continuer avec",
                         style: TextStyle(fontSize: 16, color: Colors.black),

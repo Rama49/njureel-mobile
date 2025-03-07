@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:njureel/DateTime.dart';
 import 'package:njureel/feature/doctorMap/DoctorMap.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
@@ -85,6 +84,7 @@ class Welcome extends StatelessWidget {
                 ),
                 SizedBox(height: 15),
                 Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Carousel(
                         texto: context.l10n.cardiologie,
@@ -112,6 +112,7 @@ class Welcome extends StatelessWidget {
                 ),
                 SizedBox(height: 15),
                 Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     CardReutilisable(
                         texto: context.l10n.doctor,
