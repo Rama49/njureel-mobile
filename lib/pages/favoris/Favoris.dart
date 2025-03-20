@@ -1,19 +1,51 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/feature/cardIcon/CardIcon.dart';
-import 'package:njureel/feature/cardPhoto1/CardPhoto1.dart';
+import 'package:njureel/feature/paremsProfil/ParamsProfil.dart';
 import 'package:njureel/l10n/l10n.dart';
+import 'package:njureel/pages/service/view/Service.dart';
 import 'package:njureel/pages/welcome/view/Welcome.dart';
 import 'package:njureel/pages/welcome/widget/navbar.dart';
-import 'package:njureel/reutilisable/doctorCard/DoctorCard.dart';
 import 'package:njureel/reutilisable/entete/Entete.dart';
 
-class Favoris extends StatelessWidget {
+class Favoris extends StatefulWidget {
   const Favoris({super.key});
+
+  @override
+  State<Favoris> createState() => _FavorisState();
+}
+
+class _FavorisState extends State<Favoris> {
+  final PageController _pageController = PageController();
+  int _currentIndex = 1;
+
+  final List<Widget> _pages = [
+    const Welcome(),
+    const Favoris(),
+    const Service(),
+    const Paramsprofil()
+  ];
+
+  void _onTabChange(int index) {
+    setState(() {
+      _currentIndex = index;
+    });
+    _pageController.jumpToPage(index);
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SingleChildScrollView(
+      body:PageView(
+  controller: _pageController,
+  onPageChanged: (index) {
+    setState(() {
+      _currentIndex = index;
+    });
+  },
+  children: [
+  
+    // First Page (can be multiple pages inside the list of children)
+  SingleChildScrollView(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 20),
           child: Column(
@@ -39,7 +71,7 @@ class Favoris extends StatelessWidget {
                 ],
               ),
               SizedBox(height: 20),
-              Row(
+              const Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   CardIcon(),
@@ -51,22 +83,16 @@ class Favoris extends StatelessWidget {
           ),
         ),
       ),
-      bottomNavigationBar: Container(
+
+  ],
+),
+      bottomNavigationBar: SizedBox(
         height: 90,
-        child: GNavBar(
-          onTabChange: (index) {
-            if (index == 0) {
-              // Par exemple, si c'est le premier onglet
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => Welcome(), // Navigue vers Welcome
-                ),
-              );
-            }
-          },
-        ),
-      ),
+        child:GNavBar(
+          selectedIndex: _currentIndex,
+          onTabChange: _onTabChange,
+        ),  ),
+    
     );
   }
 }

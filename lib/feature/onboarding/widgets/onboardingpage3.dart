@@ -49,7 +49,7 @@ class OnbordingPage3 extends StatelessWidget {
                             style: TextStyle(
                                 fontSize: 16, fontWeight: FontWeight.bold),
                           ),
-                          SizedBox(width: 16),
+                          SizedBox(width: 1),
                         ],
                       ),
                     ),
@@ -66,23 +66,20 @@ class OnbordingPage3 extends StatelessWidget {
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
                           Padding(
-                            padding: EdgeInsets.symmetric(
+                            padding: const EdgeInsets.symmetric(
                                 horizontal: 12, vertical: 3),
-                            child: Image.asset(
-                              Assets.image.google.path,
-                              width: 35,
-                            ),
+                            child: Image.asset(Assets.image.google.path, width: 35, height: 30),
                           ),
                           const Text(
                             "Continuer avec Google",
                             style: TextStyle(
                                 fontSize: 16, fontWeight: FontWeight.bold),
                           ),
-                          const Spacer(),
+                          const SizedBox(width: 1),
                         ],
                       ),
                     ),
-                  ),
+                 ),
                   const SizedBox(height: 15),
                   SizedBox(
                     width: screenWidth,
@@ -91,25 +88,25 @@ class OnbordingPage3 extends StatelessWidget {
                         side: const BorderSide(color: Colors.grey, width: 1),
                         borderRadius: BorderRadius.circular(10),
                       ),
-                      child: Row(
+                      child: const Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          const Padding(
+                          Padding(
                             padding: EdgeInsets.symmetric(
                                 horizontal: 12, vertical: 3),
-                            child: Icon(Icons.apple,
-                                size: 35, color: Colors.black),
+                            child: Icon(Icons.apple_rounded,
+                                size: 35, color: Colors.blue),
                           ),
-                          const Text(
-                            "Continuer avec iPhone",
+                          Text(
+                            'Continuer avec Iphone',
                             style: TextStyle(
                                 fontSize: 16, fontWeight: FontWeight.bold),
                           ),
-                          const Spacer(),
+                          SizedBox(width: 1),
                         ],
                       ),
                     ),
-                  ),
+                   ),
                 ],
               ),
               const SizedBox(height: 20),
@@ -122,6 +119,7 @@ class OnbordingPage3 extends StatelessWidget {
                   onPressed: () {
                     Navigator.push(
                       context,
+                      // ignore: inference_failure_on_instance_creation
                       MaterialPageRoute(
                         builder: (context) => const Login_Page(),
                       ),
@@ -154,6 +152,7 @@ class OnbordingPage3 extends StatelessWidget {
                     onTap: () {
                       Navigator.push(
                         context,
+                        // ignore: inference_failure_on_instance_creation
                         MaterialPageRoute(
                           builder: (context) => const SignUp_Page(),
                         ),

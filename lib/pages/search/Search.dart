@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/feature/cardPhoto1/CardPhoto1.dart';
 import 'package:njureel/l10n/l10n.dart';
-import 'package:njureel/pages/favoris/Favoris.dart';
 import 'package:njureel/reutilisable/entete/Entete.dart';
 
 class Search extends StatelessWidget {

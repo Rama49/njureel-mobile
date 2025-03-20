@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/gen/assets.gen.dart';
+import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/pages/mdp/view/Mdp_Page.dart';
 import 'package:njureel/pages/welcome/view/Welcome.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
@@ -9,6 +10,9 @@ class Login_Page extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
+                            final screenWidth = MediaQuery.of(context).size.width;
+
     return Scaffold(
       appBar: AppBar(
         backgroundColor: const Color.fromARGB(255, 246, 241, 243),
@@ -86,11 +90,13 @@ class Login_Page extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   ButtonReutilisable(
+                    size: screenWidth * 0.06,
                     width: 300,
-                    text: "Se connecter",
+                    text: context.l10n.login,
                     onPressed: () {
                       Navigator.push(
                         context,
+                        // ignore: inference_failure_on_instance_creation
                         MaterialPageRoute(
                             builder: (context) => const Welcome()),
                       );
@@ -108,14 +114,15 @@ class Login_Page extends StatelessWidget {
                         onTap: () {
                           Navigator.push(
                             context,
+                            // ignore: inference_failure_on_instance_creation
                             MaterialPageRoute(
                               builder: (context) => const Mdp_Page(),
                             ),
                           );
                         },
-                        child: const Text(
-                          "Mot de passe oublier?",
-                          style: TextStyle(
+                        child: Text(
+                          context.l10n.oublie,
+                          style: const TextStyle(
                             fontSize: 16,
                             color: Colors.blue,
                             decoration: TextDecoration.underline,
@@ -123,9 +130,9 @@ class Login_Page extends StatelessWidget {
                         ),
                       ),
                       SizedBox(width: 5),
-                      const Text(
-                        "ou continuer avec",
-                        style: TextStyle(fontSize: 16, color: Colors.black),
+                      Text(
+                        context.l10n.continuer,
+                        style: const TextStyle(fontSize: 16, color: Colors.black),
                       ),
                     ],
                   ),

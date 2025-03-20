@@ -93,5 +93,16 @@
   "day": "Il y a 1 jour",
   "doc": "Le Dr Muhammad est un bon médecin. Il est très prudent et responsable.",
   "favoris": "Favoris",
-  "search":"Recherche"
+  "search": "Recherche",
+  "paramsProfil": "Profil",
+  "login": "Se Connecter",
+  "signUp": "S'inscrire",
+  "oublie": "Mot de passe oublier?",
+  "continuer": "ou continuer avec",
+  "compte": "j'ai déjà un compte",
+  "select": "sélectionnez les détails de Confael que nous devons utiliser pour réinitialiser votre mot de passe",
+  "send": "Envoye",
+  "logout": "Deconnecter",
+  "upgrade": "Revoir"
+
 }

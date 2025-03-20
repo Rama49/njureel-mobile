@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:njureel/feature/onboarding/view/onboardingScreen.dart';
 import 'package:njureel/feature/onboarding/widgets/onboardingpage1.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/pages/welcome/view/Welcome.dart';
@@ -104,11 +103,13 @@ class OnboardingPage extends StatelessWidget {
                     onPressed: () {
                       Navigator.push(
                         context,
+                        // ignore: inference_failure_on_instance_creation
                         MaterialPageRoute(
                           builder: (context) => OnboardingPage1(
                             onTap: () {
                               Navigator.push(
                                 context,
+                                // ignore: inference_failure_on_instance_creation
                                 MaterialPageRoute(
                                   builder: (context) => const Welcome(),
                                 ),

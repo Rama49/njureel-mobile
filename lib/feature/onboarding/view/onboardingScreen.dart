@@ -15,6 +15,7 @@ class OnboardingScreen extends StatelessWidget {
             onTap: () {
               Navigator.pushReplacement(
                 context,
+                // ignore: inference_failure_on_instance_creation
                 MaterialPageRoute(
                   builder: (context) => const OnboardingScreen(),
                 ),
@@ -25,6 +26,7 @@ class OnboardingScreen extends StatelessWidget {
             onTap: () {
               Navigator.pushReplacement(
                 context,
+                // ignore: inference_failure_on_instance_creation
                 MaterialPageRoute(
                   builder: (context) => const OnboardingScreen(),
                 ),
@@ -35,6 +37,7 @@ class OnboardingScreen extends StatelessWidget {
             onTap: () {
               Navigator.pushReplacement(
                 context,
+                // ignore: inference_failure_on_instance_creation
                 MaterialPageRoute(
                   builder: (context) => const OnboardingScreen(),
                 ),

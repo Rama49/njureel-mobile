@@ -93,7 +93,16 @@
   "day":"1 day ago",
   "doc":"Dr.Muhammad is rally a nice Doctor. He is very carreful & responsable",
   "favoris": "Favorite",
-  "search":"Search"
-
+  "search":"Search",
+  "paramsProfil":"Profile",
+  "login":"Login",
+  "signUp":"Sign Up",
+  "oublie":"Forgot Password",
+  "continuer":"or continue with",
+  "compte":"I already have an account",
+  "select": "select the Confael details we should use to reset your password",
+  "send": "Send",
+  "logout": "Logout",
+  "upgrade": "Upgrade"
 
 }

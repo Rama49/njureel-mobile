@@ -6,6 +6,7 @@ import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 import 'package:njureel/reutilisable/cardPhoto/CardPhoto.dart';
 
+// ignore: must_be_immutable
 class Doctorcard extends StatelessWidget {
   Doctorcard({super.key});
 
@@ -13,10 +14,13 @@ class Doctorcard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+        final screenWidth = MediaQuery.of(context).size.width;
+
     return Card(
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
+          // ignore: use_colored_box
           Container(
             color: const Color.fromARGB(255, 240, 235, 235),
             child: Image.asset(Assets.image.doctor1.path),
@@ -25,11 +29,12 @@ class Doctorcard extends StatelessWidget {
             child: Column(
                crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                CustomText(
-                    text: "Dr Diagne", fontSize: 22, fontWeight: FontWeight.bold),
-                SizedBox(height: 15),
                 const CustomText(
-                  text: "Dalal Jamm(gynecologue)",
+                    // ignore: lines_longer_than_80_chars
+                    text: 'Dr Diagne', fontSize: 22, fontWeight: FontWeight.bold,),
+                const SizedBox(height: 15),
+                const CustomText(
+                  text: 'Dalal Jamm(gynecologue)',
                   fontSize: 15,
                 ),
                 const SizedBox(height: 15),
@@ -39,7 +44,7 @@ class Doctorcard extends StatelessWidget {
                     Row(
                       children: [
                         Image.asset(Assets.image.star.path),
-                        Text("(4.5)",
+                        const Text('(4.5)',
                         style: TextStyle(fontSize: 15),
                         ),
                       ],
@@ -47,6 +52,7 @@ class Doctorcard extends StatelessWidget {
                     // const SizedBox(width: 0),
                     ElevatedButton(
                       onPressed: () {
+                        // ignore: inference_failure_on_function_invocation
                         showModalBottomSheet(
                           context: context,
                           isScrollControlled: true,
@@ -277,20 +283,20 @@ class Doctorcard extends StatelessWidget {
                                                           fontSize: 22)),
                                                   Row(
                                                     children: [
-                                                      Container(
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                             texto: context
                                                                 .l10n.heure,
                                                           )),
-                                                      SizedBox(width: 5),
-                                                      Container(
+                                                      const SizedBox(width: 5),
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                               texto: context
                                                                   .l10n.heure1)),
-                                                      SizedBox(width: 10),
-                                                      Container(
+                                                      const SizedBox(width: 10),
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                               texto: context
@@ -299,14 +305,14 @@ class Doctorcard extends StatelessWidget {
                                                   ),
                                                   Row(
                                                     children: [
-                                                      Container(
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                             texto: context
                                                                 .l10n.heure,
                                                           )),
-                                                      SizedBox(width: 10),
-                                                      Container(
+                                                      const SizedBox(width: 10),
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                               texto: context
@@ -317,9 +323,11 @@ class Doctorcard extends StatelessWidget {
                                               ),
             
                                               ButtonReutilisable(
+                                                size: screenWidth*0.5,
                                                 height: 45,
                                                 text: context.l10n.apointement,
                                                 onPressed: () {
+                                                  // ignore: inference_failure_on_function_invocation
                                                   showDialog(
                                                     context: context,
                                                     builder:
@@ -468,11 +476,13 @@ class Doctorcard extends StatelessWidget {
                                                                         .spaceBetween,
                                                                 children: [
                                                                   ButtonReutilisable(
+                                                                    size: screenWidth*0.5,
                                                                     backgroundColor:
                                                                         const Color.fromARGB(255, 238, 226, 226),
                                                                     width: 110,
                                                                     height: 50,
                                                                     borderRadius: 12,
+                                                                    // ignore: lines_longer_than_80_chars
                                                                     text: context.l10n.cancel,
                                                                     textColor: Colors.grey,
                                                                     onPressed:
@@ -480,6 +490,7 @@ class Doctorcard extends StatelessWidget {
                                                                       Navigator
                                                                           .push(
                                                                         context,
+                                                                        // ignore: inference_failure_on_instance_creation
                                                                         MaterialPageRoute(
                                                                             builder: (context) =>
                                                                                 Doctorcard()),
@@ -487,6 +498,8 @@ class Doctorcard extends StatelessWidget {
                                                                     },
                                                                   ),
                                                                   ButtonReutilisable(
+                                                                    // ignore: lines_longer_than_80_chars
+                                                                    size: screenWidth*0.5,
                                                                    width: 110,
                                                                     height: 50,
                                                                     borderRadius: 12,
@@ -496,9 +509,12 @@ class Doctorcard extends StatelessWidget {
                                                                       Navigator
                                                                           .push(
                                                                         context,
+                                                                        // ignore: inference_failure_on_instance_creation
                                                                         MaterialPageRoute(
+                                                                            // ignore: lines_longer_than_80_chars
                                                                             builder: (context) =>
-                                                                                Doctorcard()),
+                                                                                // ignore: lines_longer_than_80_chars
+                                                                                Doctorcard(),),
                                                                       );
                                                                     },
                                                                   )

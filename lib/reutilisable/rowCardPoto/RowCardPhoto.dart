@@ -35,25 +35,25 @@ class Rowcardphoto extends StatelessWidget {
                 CustomText(
                     text: doctorName,
                     fontSize: 22,
-                    fontWeight: FontWeight.bold),
-                SizedBox(height: 15),
-                Text(
-                  "Dalal Jamm(gynecologue)",
+                    fontWeight: FontWeight.bold,),
+                const SizedBox(height: 15),
+                const Text(
+                  'Dalal Jamm(gynecologue)',
                   softWrap: true,
-                  style: const TextStyle(fontSize: 15),
+                  style: TextStyle(fontSize: 15),
                   overflow: TextOverflow.ellipsis,
                   maxLines: 3,
                 ),
                 const SizedBox(height: 15),
                 Row(
                   children: [
-                    Container(
+                    ColoredBox(
                         color: color,
                         child: CustomText(
                           text: fee,
                           fontSize: 15,
                           colore: colore,
-                        )),
+                        ),),
                     Align(
                       alignment: Alignment.centerRight, // Aligner à droite
 
@@ -67,7 +67,7 @@ class Rowcardphoto extends StatelessWidget {
                   ],
                 ),
               ],
-            )
+            ),
           ],
         ),
       ),
@@ -76,24 +76,20 @@ class Rowcardphoto extends StatelessWidget {
 }
 
 class CustomImage extends StatelessWidget {
-  final String imagePath;
 
   const CustomImage({Key? key, required this.imagePath}) : super(key: key);
+  final String imagePath;
 
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 0),
+      padding: EdgeInsets.zero,
       child: Image.asset(imagePath),
     );
   }
 }
 
 class CustomText extends StatelessWidget {
-  final String text;
-  final double? fontSize;
-  final FontWeight? fontWeight;
-  final Color? colore;
 
   const CustomText({
     Key? key,
@@ -102,15 +98,19 @@ class CustomText extends StatelessWidget {
     this.fontWeight,
     this.colore,
   }) : super(key: key);
+  final String text;
+  final double? fontSize;
+  final FontWeight? fontWeight;
+  final Color? colore;
 
   @override
   Widget build(BuildContext context) {
     return Text(
       text,
       style: TextStyle(
-        fontSize: fontSize ?? 14, // Valeur par défaut si non fourni
+        fontSize: fontSize ?? 14, 
         fontWeight:
-            fontWeight ?? FontWeight.normal, // Valeur par défaut si non fourni
+            fontWeight ?? FontWeight.normal, 
       ),
     );
   }

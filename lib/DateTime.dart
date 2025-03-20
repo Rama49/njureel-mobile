@@ -2,7 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:table_calendar/table_calendar.dart';
 
 class Calendar extends StatefulWidget {
+  const Calendar({super.key});
+
   @override
+  // ignore: library_private_types_in_public_api
   _CalendarState createState() => _CalendarState();
 }
 
@@ -15,11 +18,11 @@ class _CalendarState extends State<Calendar> {
     return Column(
         children: [
           // Calendrier avec une hauteur réduite
+          // ignore: inference_failure_on_instance_creation
           TableCalendar(
             firstDay: DateTime.now(),
             lastDay: DateTime(DateTime.now().year + 1),
             focusedDay: _focusedDate,
-            calendarFormat: CalendarFormat.month,
             selectedDayPredicate: (day) => isSameDay(_selectedDate, day),
             onDaySelected: (selectedDay, focusedDay) {
               setState(() {
@@ -28,7 +31,7 @@ class _CalendarState extends State<Calendar> {
               });
             },
             rowHeight: 25, // Hauteur de chaque ligne (par défaut : 52.0)
-            calendarStyle: CalendarStyle(
+            calendarStyle: const CalendarStyle(
               todayDecoration: BoxDecoration(
                 color: Colors.green,
                 shape: BoxShape.circle,
@@ -40,7 +43,7 @@ class _CalendarState extends State<Calendar> {
               outsideDaysVisible: false,
               cellMargin: EdgeInsets.all(4), // Marges autour des cellules
             ),
-            headerStyle: HeaderStyle(
+            headerStyle: const HeaderStyle(
               formatButtonVisible: false, // Supprime le bouton de format
               titleCentered: true, // Centre le titre
               titleTextStyle: TextStyle(fontSize: 16), // Réduit la taille du texte

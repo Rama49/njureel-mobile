@@ -10,6 +10,8 @@ class Createpassword extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+        final screenWidth = MediaQuery.of(context).size.width;
+
     return Scaffold(
         appBar: AppBar(
           backgroundColor: const Color.fromARGB(255, 246, 241, 243),
@@ -64,8 +66,10 @@ class Createpassword extends StatelessWidget {
             ),
             SizedBox(height: 40),
             ButtonReutilisable(
+              size: screenWidth*0.06,
               text: context.l10n.save,
               onPressed: () {
+                // ignore: inference_failure_on_function_invocation
                 showDialog(
                   context: context,
                   builder: (BuildContext context) {
@@ -94,15 +98,18 @@ class Createpassword extends StatelessWidget {
                               style: TextStyle(fontSize: 19),
                             ),
                           ),
-                          SizedBox(height: 20),
+                          const SizedBox(height: 20),
                           Padding(
                             padding: const EdgeInsets.only(
                                 right: 20, left: 20, bottom: 50),
                             child: ButtonReutilisable(
+                                              size: screenWidth*0.06,
+
                               text: context.l10n.save,
                               onPressed: () {
                                 Navigator.push(
                                   context,
+                                  // ignore: inference_failure_on_instance_creation
                                   MaterialPageRoute(
                                       builder: (context) => Profil()),
                                 );

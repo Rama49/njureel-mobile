@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:njureel/gen/assets.gen.dart';
-import 'package:njureel/l10n/l10n.dart';
 
 class EnteteReutilisable extends StatelessWidget {
   final Icon icon;
@@ -54,11 +52,11 @@ class EnteteReutilisable extends StatelessWidget {
               ),
               PopupMenuItem<int>(
                 value: 2,
-                child:  Text(option3), // Option supplémentaire
+                child:  Text(option3), 
               ),
               PopupMenuItem<int>(
                 value: 2,
-                child:  Text(option4), // Option supplémentaire
+                child:  Text(option4), 
               ),
             ],
           ),

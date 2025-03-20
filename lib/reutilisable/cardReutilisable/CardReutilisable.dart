@@ -1,34 +1,36 @@
 import 'package:flutter/material.dart';
-import 'package:njureel/gen/assets.gen.dart'; // Assurez-vous que votre asset est bien importé.
 
-class CardReutilisable extends StatefulWidget {
-  final String texto; // Le texte personnalisé
-  final String imagePath; // Le chemin de l'image à afficher
+class CardReutilisable extends StatefulWidget { // Le chemin de l'image à afficher
 
   const CardReutilisable({
-    Key? key,
-    required this.texto, // Le texte à afficher
-    required this.imagePath, // Le chemin de l'image
-  }) : super(key: key);
+    super.key,
+    // ignore: always_put_required_named_parameters_first
+    required this.texto, 
+    // ignore: always_put_required_named_parameters_first
+    required this.imagePath, 
+  });
+  final String texto; 
+  final String imagePath;
 
   @override
+  // ignore: library_private_types_in_public_api
   _CardReutilisableState createState() => _CardReutilisableState();
 }
 
 class _CardReutilisableState extends State<CardReutilisable> {
-  bool _isSelected = false; // Gère l'état de sélection localement
+  bool _isSelected = false; 
 
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
         setState(() {
-          _isSelected = !_isSelected; // Inverse l'état lors d'un clic
+          _isSelected = !_isSelected; 
         });
       },
       child: Card(
-        color: _isSelected ? Colors.blue : Colors.white, // Couleur de fond
-        child: Container(
+        color: _isSelected ? Colors.blue : Colors.white, 
+        child: SizedBox(
           width: 72,
           height: 70,
           child: Padding(

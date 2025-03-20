@@ -106,11 +106,13 @@ class OnboardingPage1 extends StatelessWidget {
                         onPressed: () {
                           Navigator.push(
                             context,
+                            // ignore: inference_failure_on_instance_creation
                             MaterialPageRoute(
                               builder: (context) => OnboardingPage2(
                                 onTap: () {
                                   Navigator.push(
                                     context,
+                                    // ignore: inference_failure_on_instance_creation
                                     MaterialPageRoute(
                                       builder: (context) => const OnboardingScreen(),
                                     ),

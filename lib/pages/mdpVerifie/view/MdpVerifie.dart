@@ -10,6 +10,8 @@ class Mdpverifie extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final screenWidth = MediaQuery.of(context).size.width;
+
     return Scaffold(
       appBar: AppBar(
         backgroundColor: const Color.fromARGB(255, 246, 241, 243),
@@ -33,7 +35,8 @@ class Mdpverifie extends StatelessWidget {
             child: Image.asset(Assets.image.enveloppe.path),
           ),
           Text(context.l10n.mdpSent, style: TextStyle(fontSize: 20)),
-          Text("njureel@gmail.com", style: TextStyle(color: Colors.blue, fontSize: 20)),
+          Text("njureel@gmail.com",
+              style: TextStyle(color: Colors.blue, fontSize: 20)),
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 20),
             child: Row(
@@ -161,13 +164,16 @@ class Mdpverifie extends StatelessWidget {
             ),
           ),
           ButtonReutilisable(
-            text: context.l10n.codeVerify, 
-          onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) =>  Createpassword()),
-                  );
-                },)
+            size: screenWidth * 0.05,
+            text: context.l10n.codeVerify,
+            onPressed: () {
+              Navigator.push(
+                context,
+                // ignore: inference_failure_on_instance_creation
+                MaterialPageRoute(builder: (context) => const Createpassword()),
+              );
+            },
+          )
         ],
       ),
     );

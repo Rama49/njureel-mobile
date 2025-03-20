@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/pages/welcome/view/Welcome.dart';
@@ -13,6 +12,9 @@ class Profil extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
+                final screenWidth = MediaQuery.of(context).size.width;
+
     return Scaffold(
       appBar: AppBar(
         backgroundColor: const Color.fromARGB(255, 246, 241, 243),
@@ -173,8 +175,10 @@ class Profil extends StatelessWidget {
           ),
           SizedBox(height: 20),
           ButtonReutilisable(
+            size: screenWidth*0.06,
               text: context.l10n.save,
               onPressed: () {
+                // ignore: inference_failure_on_function_invocation
                 showDialog(
                   context: context,
                   builder: (BuildContext context) {
@@ -183,9 +187,9 @@ class Profil extends StatelessWidget {
                       content: Column(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          SizedBox(height: 100),
+                          const SizedBox(height: 100),
                           Image.asset(Assets.image.successful.path),
-                          SizedBox(height: 40),
+                          const SizedBox(height: 40),
                           Padding(
                             padding: const EdgeInsets.all(16.0),
                             child: Text(
@@ -200,20 +204,22 @@ class Profil extends StatelessWidget {
                             padding: const EdgeInsets.symmetric(horizontal: 20),
                             child: Text(
                               context.l10n.textCongrat,
-                              style: TextStyle(fontSize: 19),
+                              style: const TextStyle(fontSize: 19),
                             ),
                           ),
-                          SizedBox(height: 20),
+                          const SizedBox(height: 20),
                           Padding(
                             padding: const EdgeInsets.only(
                                 right: 20, left: 20, bottom: 50),
                             child: ButtonReutilisable(
+                              size: screenWidth*0.06,
                               text: context.l10n.back,
                               onPressed: () {
                                 Navigator.push(
                                   context,
+                                  // ignore: inference_failure_on_instance_creation
                                   MaterialPageRoute(
-                                      builder: (context) => Welcome()),
+                                      builder: (context) => const Welcome(),),
                                 );
                               },
                             ),
@@ -230,88 +236,5 @@ class Profil extends StatelessWidget {
     );
   }
 
-  // Méthode pour construire un champ d'entrée réutilisable
-  Widget _buildInputField(BuildContext context, String label, IconData icon) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(label, style: const TextStyle(fontWeight: FontWeight.bold)),
-          const SizedBox(height: 10),
-          TextField(
-            decoration: InputDecoration(
-              labelText: label,
-              prefixIcon: Icon(icon),
-              border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(8),
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  // Méthode pour construire le champ de sélection de genre
-  Widget _buildGenderSelector(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const Text("Genre", style: TextStyle(fontWeight: FontWeight.bold)),
-          const SizedBox(height: 10),
-          ValueListenableBuilder<String?>(
-            valueListenable: selectedGender,
-            builder: (context, value, _) {
-              return GestureDetector(
-                onTap: () => _showGenderSelectionModal(context),
-                child: AbsorbPointer(
-                  child: TextField(
-                    decoration: InputDecoration(
-                      labelText: value ?? "Choisir un genre",
-                      prefixIcon: const Icon(Icons.person),
-                      border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(8),
-                      ),
-                      suffixIcon: const Icon(Icons.arrow_drop_down),
-                    ),
-                  ),
-                ),
-              );
-            },
-          ),
-        ],
-      ),
-    );
-  }
-
-  // Méthode pour afficher le modal de sélection du genre
-  void _showGenderSelectionModal(BuildContext context) {
-    showModalBottomSheet(
-      context: context,
-      builder: (BuildContext context) {
-        return Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            ListTile(
-              title: const Text("Male"),
-              onTap: () {
-                selectedGender.value = "Male";
-                Navigator.pop(context);
-              },
-            ),
-            ListTile(
-              title: const Text("Female"),
-              onTap: () {
-                selectedGender.value = "Female";
-                Navigator.pop(context);
-              },
-            ),
-          ],
-        );
-      },
-    );
-  }
+ 
 }

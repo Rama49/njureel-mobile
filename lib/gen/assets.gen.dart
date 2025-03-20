@@ -157,6 +157,27 @@ class $AssetsImageGen {
 /// File path: assets/stroke.png
   AssetGenImage get Stroke => const AssetGenImage('assets/Stroke.png');
 
+/// File path: assets/callVideo.png
+  AssetGenImage get callVideo => const AssetGenImage('assets/callVideo.png');
+
+/// File path: assets/callVideo1.png
+  AssetGenImage get callVideo1 => const AssetGenImage('assets/callVideo1.png');
+
+/// File path: assets/person1.png
+  AssetGenImage get person1 => const AssetGenImage('assets/person1.png');
+
+/// File path: assets/person2.png
+  AssetGenImage get person2 => const AssetGenImage('assets/person2.png');
+
+/// File path: assets/person3.png
+  AssetGenImage get person3 => const AssetGenImage('assets/person3.png');
+
+/// File path: assets/person4.png
+  AssetGenImage get person4 => const AssetGenImage('assets/person4.png');
+
+/// File path: assets/iconFond.png
+  AssetGenImage get iconFond => const AssetGenImage('assets/iconfond.png');
+
 
   /// List of all assets
   List<AssetGenImage> get values => [
@@ -205,7 +226,14 @@ class $AssetsImageGen {
         camera,
         massege,
         etoileR,
-        Stroke
+        Stroke,
+        callVideo,
+        callVideo1,
+        person1,
+        person2,
+        person3,
+        person4,
+        iconFond
       ];
 }
 
@@ -214,6 +242,7 @@ class Assets {
 
   static const $AssetsImageGen image = $AssetsImageGen();
 
+  // ignore: inference_failure_on_uninitialized_variable
   static var loginPhoto;
 }
 

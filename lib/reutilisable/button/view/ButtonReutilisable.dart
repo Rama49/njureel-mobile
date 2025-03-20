@@ -10,6 +10,7 @@ class ButtonReutilisable extends StatelessWidget {
     this.width = 330,
     this.height = 60,
     this.borderRadius = 20,
+    required this.size,
   });
   final String text;
   final VoidCallback onPressed;
@@ -18,6 +19,7 @@ class ButtonReutilisable extends StatelessWidget {
   final double width;
   final double height;
   final double borderRadius;
+  final double size;
 
   @override
   Widget build(BuildContext context) {
@@ -36,7 +38,7 @@ class ButtonReutilisable extends StatelessWidget {
         ),
         child: Text(
           text,
-          style: TextStyle(fontSize: 18, color: textColor),
+          style: TextStyle(fontSize: size, color: textColor),
         ),
       ),
     );

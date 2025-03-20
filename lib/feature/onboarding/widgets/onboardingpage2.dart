@@ -76,7 +76,7 @@ class OnboardingPage2 extends StatelessWidget {
                     ),
                     const SizedBox(height: 40),
                     const Text(
-                      "Trouver un médecin qui prendra en charge au mieux votre santé et votre alarme médicale",
+                      'Trouver un médecin qui prendra en charge au mieux votre santé et votre alarme médicale',
                       style: TextStyle(
                         color: Colors.white,
                         fontSize: 18,
@@ -106,11 +106,13 @@ class OnboardingPage2 extends StatelessWidget {
                       onPressed: () {
                         Navigator.push(
                           context,
+                          // ignore: inference_failure_on_instance_creation
                           MaterialPageRoute(
                             builder: (context) => OnbordingPage3(
                               onTap: () {
                                 Navigator.push(
                                   context,
+                                  // ignore: inference_failure_on_instance_creation
                                   MaterialPageRoute(
                                     builder: (context) =>
                                         const OnboardingScreen(),

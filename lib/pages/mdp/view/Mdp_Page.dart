@@ -9,6 +9,8 @@ class Mdp_Page extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final screenWidth = MediaQuery.of(context).size.width;
+
     return Scaffold(
       appBar: AppBar(
         backgroundColor: const Color.fromARGB(255, 246, 241, 243),
@@ -41,7 +43,8 @@ class Mdp_Page extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(left: 30),
               child: Text(
-                  "sélectionnez les détails de Confael que nous devons utiliser pour réinitialiser votre mot de passe",style: TextStyle(fontSize: 15)),
+                  context.l10n.select,
+                  style: TextStyle(fontSize: 15)),
             ),
             const SizedBox(height: 30),
             Padding(
@@ -125,10 +128,12 @@ class Mdp_Page extends StatelessWidget {
               ),
             ),
             ButtonReutilisable(
-              text: "Envoyer",
+              size: screenWidth * 0.06,
+              text: context.l10n.send,
               onPressed: () {
                 Navigator.push(
                   context,
+                  // ignore: inference_failure_on_instance_creation
                   MaterialPageRoute(builder: (context) => const Mdpverifie()),
                 );
               },

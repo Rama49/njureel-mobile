@@ -15,6 +15,8 @@ class CardPhoto1 extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final screenWidth = MediaQuery.of(context).size.width;
+
     return Card(
       child: Center(
         child: Padding(
@@ -24,17 +26,21 @@ class CardPhoto1 extends StatelessWidget {
             children: [
               Image.asset(Assets.image.doctor1.path),
               CustomText(
-                  text: "Dr.Gavin", fontSize: 18, fontWeight: FontWeight.bold),
+                text: 'Dr.Gavin',
+                fontSize: screenWidth * 0.05,
+                fontWeight: FontWeight.bold,
+              ),
               CustomText(text: context.l10n.neurologist),
               Row(
                 children: [
                   Image.asset(Assets.image.star.path),
-                  CustomText(text: "(4.9)", fontSize: 15),
+                  CustomText(text: '(4.9)', fontSize: screenWidth * 0.05),
                   Padding(
                     padding: const EdgeInsets.only(left: 27),
                     child: SizedBox(
                       child: ElevatedButton(
                         onPressed: () {
+                          // ignore: inference_failure_on_function_invocation
                           showModalBottomSheet(
                             context: context,
                             isScrollControlled: true,
@@ -57,7 +63,7 @@ class CardPhoto1 extends StatelessWidget {
                                     maxChildSize: 1.0,
                                     builder: (context, scrollController) {
                                       return Container(
-                                        decoration: BoxDecoration(
+                                        decoration: const BoxDecoration(
                                           color: Colors.white,
                                           borderRadius: BorderRadius.only(
                                             topLeft: Radius.circular(20),
@@ -66,29 +72,32 @@ class CardPhoto1 extends StatelessWidget {
                                         ),
                                         child: Padding(
                                           padding: const EdgeInsets.symmetric(
-                                              horizontal: 20),
+                                              horizontal: 20,),
                                           child: Column(
                                             children: [
                                               Padding(
                                                 padding:
                                                     const EdgeInsets.symmetric(
-                                                        vertical: 20),
+                                                        vertical: 20,),
                                                 child: Row(
                                                   children: [
                                                     GestureDetector(
                                                         onTap: () {
-                                                          Navigator.pop(context);
+                                                          Navigator.pop(
+                                                              context,);
                                                         },
                                                         child: const Icon(
-                                                            Icons.arrow_back)),
+                                                            Icons.arrow_back,),),
                                                     Padding(
                                                       padding:
                                                           const EdgeInsets.only(
-                                                              left: 120),
+                                                              left: 120,),
                                                       child: Text(
                                                         context.l10n.filter,
-                                                        style: const TextStyle(
-                                                          fontSize: 25,
+                                                        style: TextStyle(
+                                                          fontSize:
+                                                              screenWidth *
+                                                                  0.05,
                                                           fontWeight:
                                                               FontWeight.bold,
                                                         ),
@@ -99,25 +108,31 @@ class CardPhoto1 extends StatelessWidget {
                                               ),
                                               Row(
                                                 children: [
-                                                  Container(
+                                                  SizedBox(
                                                     width: 152,
                                                     height: 50,
                                                     child: ButtonReutilisable(
                                                       text: context.l10n.online,
+                                                      size: screenWidth * 0.05,
                                                       onPressed: () {
                                                         Navigator.pop(context);
                                                       },
                                                     ),
                                                   ),
-                                                  SizedBox(width: 5),
-                                                  Container(
+                                                  const SizedBox(width: 5),
+                                                  SizedBox(
                                                     width: 152,
                                                     height: 50,
                                                     child: ButtonReutilisable(
+                                                      size: screenWidth * 0.05,
                                                       backgroundColor:
                                                           const Color.fromARGB(
-                                                              255, 224, 224, 224),
-                                                      text: context.l10n.offline,
+                                                              255,
+                                                              224,
+                                                              224,
+                                                              224,),
+                                                      text:
+                                                          context.l10n.offline,
                                                       textColor: Colors.black,
                                                       onPressed: () {
                                                         Navigator.pop(context);
@@ -128,89 +143,109 @@ class CardPhoto1 extends StatelessWidget {
                                               ),
                                               Expanded(
                                                   child: Column(
-                                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                                crossAxisAlignment:
+                                                    CrossAxisAlignment.start,
                                                 children: [
                                                   PriceRangeSlider(),
                                                   Select(),
-                                                  SizedBox(height: 15),
+                                                  const SizedBox(height: 15),
                                                   Text(context.l10n.schedules,
-                                                      style: const TextStyle(
+                                                      style: TextStyle(
                                                           fontWeight:
-                                                              FontWeight.bold, fontSize: 22)),
+                                                              FontWeight.bold,
+                                                          fontSize:
+                                                              screenWidth *
+                                                                  0.05,),),
                                                   Row(
                                                     children: [
-                                                      Container(
+                                                      SizedBox(
+                                                          width: 100,
+                                                          child: Horloge(
+                                                            texto: context
+                                                                .l10n.heure,
+                                                          ),),
+                                                      const SizedBox(width: 10),
+                                                      SizedBox(
+                                                          width: 100,
+                                                          child: Horloge(
+                                                            texto: context
+                                                                .l10n.heure1,
+                                                          ),),
+                                                      const SizedBox(width: 10),
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                               texto: context
-                                                                  .l10n.heure,)),
-                                                      SizedBox(width: 10),
-                                                      Container(
-                                                          width: 100,
-                                                          child: Horloge(
-                                                              texto: context
-                                                                  .l10n.heure1)),
-                                                      SizedBox(width: 10),
-                                                      Container(
-                                                          width: 100,
-                                                          child: Horloge(
-                                                              texto: context
-                                                                  .l10n.heure2)),
+                                                                  .l10n
+                                                                  .heure2,),),
                                                     ],
                                                   ),
                                                   Row(
                                                     children: [
-                                                      Container(
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                               texto: context
-                                                                  .l10n.heure3)),
-                                                      SizedBox(width: 10),
-                                                      Container(
+                                                                  .l10n
+                                                                  .heure3,),),
+                                                      const SizedBox(width: 10),
+                                                      SizedBox(
                                                           width: 100,
                                                           child: Horloge(
                                                               texto: context
-                                                                  .l10n.heure4)),
+                                                                  .l10n
+                                                                  .heure4,),),
                                                     ],
                                                   ),
                                                   Row(
                                                     children: [
                                                       Carousel(
-                                                          texto: "3.0",
-                                                          imagePath: Assets.image
-                                                              .starNoir.path),
-                                                      SizedBox(width: 10),
+                                                          texto: '3.0',
+                                                          imagePath: Assets
+                                                              .image
+                                                              .starNoir
+                                                              .path,),
+                                                      const SizedBox(width: 10),
                                                       Carousel(
-                                                          texto: "3.0",
-                                                          imagePath: Assets.image
-                                                              .starNoir.path),
-                                                      SizedBox(width: 10),
+                                                          texto: '3.0',
+                                                          imagePath: Assets
+                                                              .image
+                                                              .starNoir
+                                                              .path,),
+                                                      const SizedBox(width: 10),
                                                       Carousel(
-                                                          texto: "3.0",
-                                                          imagePath: Assets.image
-                                                              .starNoir.path),
-                                                      SizedBox(width: 10),
+                                                          texto: '3.0',
+                                                          imagePath: Assets
+                                                              .image
+                                                              .starNoir
+                                                              .path,),
+                                                      const SizedBox(width: 10),
                                                       Carousel(
-                                                          texto: "3.0",
-                                                          imagePath: Assets.image
-                                                              .starNoir.path),
+                                                          texto: '3.0',
+                                                          imagePath: Assets
+                                                              .image
+                                                              .starNoir
+                                                              .path,),
                                                     ],
                                                   ),
-                                                  SizedBox(height: 20),
+                                                  const SizedBox(height: 20),
                                                   ButtonReutilisable(
                                                     height: 46,
                                                     text: context.l10n.filter,
+                                                    size: screenWidth * 0.05,
                                                     onPressed: () {
                                                       Navigator.push(
                                                         context,
+                                                        // ignore: inference_failure_on_instance_creation
                                                         MaterialPageRoute(
-                                                            builder: (context) =>
-                                                                Search()),
+                                                            builder:
+                                                                (context) =>
+                                                                    const Search(),),
                                                       );
                                                     },
-                                                  )
+                                                  ),
                                                 ],
-                                              )),
+                                              ),),
                                             ],
                                           ),
                                         ),
@@ -225,14 +260,15 @@ class CardPhoto1 extends StatelessWidget {
                         style: ElevatedButton.styleFrom(
                           backgroundColor:
                               const Color.fromARGB(255, 210, 233, 251),
-                          padding: const EdgeInsets.symmetric(
-                              horizontal: 0, vertical: 0),
+                         
                         ),
                         child: Padding(
                           padding: const EdgeInsets.symmetric(horizontal: 5),
                           child: Text(
-                            "Voir",
-                            style: TextStyle(fontSize: 18, color: Colors.blue),
+                            'Voir',
+                            style: TextStyle(
+                                fontSize: screenWidth * 0.05,
+                                color: Colors.blue,),
                           ),
                         ),
                       ),

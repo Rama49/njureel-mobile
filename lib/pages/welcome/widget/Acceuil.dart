@@ -3,13 +3,14 @@ import 'package:flutter/material.dart';
 import 'package:njureel/feature/doctorMap/DoctorMap.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
-import 'package:njureel/reutilisable/doctorCard/DoctorCard.dart';
 
 class Acceuil extends StatelessWidget {
   const Acceuil({super.key});
 
   @override
   Widget build(BuildContext context) {
+      final screenWidth = MediaQuery.of(context).size.width;
+      
     return Center(
       child: CarouselSlider(
         items: [1, 2, 3, 4, 5].map((i) {
@@ -58,6 +59,7 @@ class Acceuil extends StatelessWidget {
                                 onPressed: () {
                                   Navigator.push(
                                     context,
+                                    // ignore: inference_failure_on_instance_creation
                                     MaterialPageRoute(
                                         builder: (context) =>  DoctorMap()),
                                   );
@@ -73,7 +75,7 @@ class Acceuil extends StatelessWidget {
                                 child: Text(
                                   context.l10n.order,
                                   style: TextStyle(
-                                      fontSize: 12, color: Colors.white),
+                                      fontSize: screenWidth * 0.033,  color: Colors.white),
                                 ),
                               ),
                             )

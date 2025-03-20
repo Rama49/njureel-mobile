@@ -1,14 +1,9 @@
-import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:njureel/DateTime.dart';
 import 'package:njureel/feature/Horloge.dart';
-import 'package:njureel/feature/Select.dart';
-import 'package:njureel/feature/cardPhoto1/CardPhoto1.dart';
-import 'package:njureel/feature/rangeSlider.dart';
 import 'package:njureel/gen/assets.gen.dart';
 import 'package:njureel/l10n/l10n.dart';
-import 'package:njureel/pages/welcome/widget/Carousel.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 import 'package:njureel/reutilisable/cardPhoto/CardPhoto.dart';
 import 'package:njureel/reutilisable/doctorCard/DoctorCard.dart';
@@ -18,12 +13,15 @@ class DoctorDetail extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final screenWidth = MediaQuery.of(context).size.width;
+
     String imagePath = Assets.image.doctor1.path;
 
     return Card(
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          // ignore: use_colored_box
           Container(
             color: const Color.fromARGB(255, 240, 235, 235),
             child: Image.asset(imagePath),
@@ -31,30 +29,30 @@ class DoctorDetail extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              CustomText(
-                  text: "Dr Diagne", fontSize: 22, fontWeight: FontWeight.bold),
-              SizedBox(height: 15),
               const CustomText(
-                text: "Dalal Jamm(gynecologue)",
+                  text: 'Dr Diagne', fontSize: 22, fontWeight: FontWeight.bold,),
+              const SizedBox(height: 15),
+              const CustomText(
+                text: 'Dalal Jamm(gynecologue)',
                 fontSize: 15,
               ),
               const SizedBox(height: 15),
               Row(
                 children: [
                   Image.asset(Assets.image.star.path),
-                  CustomText(
-                    text: "(4.5)",
+                  const CustomText(
+                    text: '(4.5)',
                     fontSize: 15,
                   ),
                 ],
               ),
-              SizedBox(height: 15),
+              const SizedBox(height: 15),
               Row(
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: [
                   ElevatedButton(
                     onPressed: () {
-                      
+                      // ignore: inference_failure_on_function_invocation
                       showModalBottomSheet(
                         context: context,
                         isScrollControlled: true,
@@ -253,7 +251,7 @@ class DoctorDetail extends StatelessWidget {
                                                                     .blue))
                                                       ],
                                                     ),
-                                                    Column(
+                                                    const Column(
                                                       crossAxisAlignment:
                                                           CrossAxisAlignment
                                                               .start,
@@ -274,7 +272,7 @@ class DoctorDetail extends StatelessWidget {
                                               ),
                                             ),
 
-                                            Calendar(),
+                                            const Calendar(),
                                             Column(
                                               crossAxisAlignment:
                                                   CrossAxisAlignment.start,
@@ -286,20 +284,20 @@ class DoctorDetail extends StatelessWidget {
                                                         fontSize: 22)),
                                                 Row(
                                                   children: [
-                                                    Container(
+                                                    SizedBox(
                                                         width: 100,
                                                         child: Horloge(
                                                           texto: context
                                                               .l10n.heure,
                                                         )),
-                                                    SizedBox(width: 5),
-                                                    Container(
+                                                    const SizedBox(width: 5),
+                                                    SizedBox(
                                                         width: 100,
                                                         child: Horloge(
                                                             texto: context
                                                                 .l10n.heure1)),
-                                                    SizedBox(width: 10),
-                                                    Container(
+                                                    const SizedBox(width: 10),
+                                                    SizedBox(
                                                         width: 100,
                                                         child: Horloge(
                                                             texto: context
@@ -308,14 +306,14 @@ class DoctorDetail extends StatelessWidget {
                                                 ),
                                                 Row(
                                                   children: [
-                                                    Container(
+                                                    SizedBox(
                                                         width: 100,
                                                         child: Horloge(
                                                           texto: context
                                                               .l10n.heure,
                                                         )),
-                                                    SizedBox(width: 10),
-                                                    Container(
+                                                    const SizedBox(width: 10),
+                                                    SizedBox(
                                                         width: 100,
                                                         child: Horloge(
                                                             texto: context
@@ -326,9 +324,11 @@ class DoctorDetail extends StatelessWidget {
                                             ),
 
                                             ButtonReutilisable(
+                                              size: screenWidth * 0.5,
                                               height: 45,
                                               text: context.l10n.apointement,
                                               onPressed: () {
+                                                // ignore: inference_failure_on_function_invocation
                                                 showDialog(
                                                   context: context,
                                                   builder:
@@ -374,11 +374,14 @@ class DoctorDetail extends StatelessWidget {
                                                                 children: [
                                                                   Center(
                                                                     child: Text(
-                                                                      context.l10n
+                                                                      context
+                                                                          .l10n
                                                                           .confirm,
                                                                       style: TextStyle(
                                                                           fontSize:
-                                                                              18, color: Colors.grey),
+                                                                              18,
+                                                                          color:
+                                                                              Colors.grey),
                                                                     ),
                                                                   ),
                                                                   SizedBox(
@@ -395,7 +398,9 @@ class DoctorDetail extends StatelessWidget {
                                                                             .id,
                                                                         style: TextStyle(
                                                                             fontSize:
-                                                                                17, color: Colors.grey),
+                                                                                17,
+                                                                            color:
+                                                                                Colors.grey),
                                                                       ),
                                                                       Text(
                                                                         "#330546549",
@@ -411,13 +416,12 @@ class DoctorDetail extends StatelessWidget {
                                                                       height:
                                                                           15),
                                                                   Container(
-                                                                    height:
-                                                                        1, 
+                                                                    height: 1,
                                                                     color: Colors
-                                                                        .grey, 
+                                                                        .grey,
                                                                     margin: EdgeInsets.symmetric(
                                                                         vertical:
-                                                                            10), 
+                                                                            10),
                                                                   ),
                                                                   Row(
                                                                     mainAxisAlignment:
@@ -428,7 +432,9 @@ class DoctorDetail extends StatelessWidget {
                                                                         "Date",
                                                                         style: TextStyle(
                                                                             fontSize:
-                                                                                18, color: Colors.grey),
+                                                                                18,
+                                                                            color:
+                                                                                Colors.grey),
                                                                       ),
                                                                       Text(
                                                                         context
@@ -441,26 +447,37 @@ class DoctorDetail extends StatelessWidget {
                                                                     ],
                                                                   ),
                                                                   Container(
-                                                                    height:
-                                                                        1, 
+                                                                    height: 1,
                                                                     color: Colors
-                                                                        .grey, 
+                                                                        .grey,
                                                                     margin: EdgeInsets.symmetric(
                                                                         vertical:
                                                                             10),
                                                                   ),
-                                                                  SizedBox(height: 15),
+                                                                  SizedBox(
+                                                                      height:
+                                                                          15),
                                                                   Row(
                                                                     mainAxisAlignment:
                                                                         MainAxisAlignment
                                                                             .spaceBetween,
                                                                     children: [
-                                                                      Text(context
-                                                                          .l10n
-                                                                          .time, style: TextStyle(fontSize: 18, color: Colors.grey),),
-                                                                      Text(context
-                                                                          .l10n
-                                                                          .heure, style: TextStyle(fontSize: 18))
+                                                                      Text(
+                                                                        context
+                                                                            .l10n
+                                                                            .time,
+                                                                        style: TextStyle(
+                                                                            fontSize:
+                                                                                18,
+                                                                            color:
+                                                                                Colors.grey),
+                                                                      ),
+                                                                      Text(
+                                                                          context
+                                                                              .l10n
+                                                                              .heure,
+                                                                          style:
+                                                                              TextStyle(fontSize: 18))
                                                                     ],
                                                                   ),
                                                                 ],
@@ -470,25 +487,41 @@ class DoctorDetail extends StatelessWidget {
                                                                 const EdgeInsets
                                                                     .symmetric(
                                                                     horizontal:
-                                                                        20, vertical: 10),
+                                                                        20,
+                                                                    vertical:
+                                                                        10),
                                                             child: Row(
                                                               mainAxisAlignment:
                                                                   MainAxisAlignment
                                                                       .spaceBetween,
                                                               children: [
                                                                 ButtonReutilisable(
+                                                                  size:
+                                                                      screenWidth *
+                                                                          0.5,
                                                                   backgroundColor:
-                                                                      const Color.fromARGB(255, 238, 226, 226),
+                                                                      const Color
+                                                                          .fromARGB(
+                                                                          255,
+                                                                          238,
+                                                                          226,
+                                                                          226),
                                                                   width: 110,
                                                                   height: 50,
-                                                                  borderRadius: 12,
-                                                                  text: context.l10n.cancel,
-                                                                  textColor: Colors.grey,
+                                                                  borderRadius:
+                                                                      12,
+                                                                  text: context
+                                                                      .l10n
+                                                                      .cancel,
+                                                                  textColor:
+                                                                      Colors
+                                                                          .grey,
                                                                   onPressed:
                                                                       () {
                                                                     Navigator
                                                                         .push(
                                                                       context,
+                                                                      // ignore: inference_failure_on_instance_creation
                                                                       MaterialPageRoute(
                                                                           builder: (context) =>
                                                                               Doctorcard()),
@@ -496,18 +529,27 @@ class DoctorDetail extends StatelessWidget {
                                                                   },
                                                                 ),
                                                                 ButtonReutilisable(
-                                                                 width: 110,
+                                                                  size:
+                                                                      screenWidth *
+                                                                          0.5,
+                                                                  width: 110,
                                                                   height: 50,
-                                                                  borderRadius: 12,
-                                                                  text: context.l10n.avance,
+                                                                  borderRadius:
+                                                                      12,
+                                                                  text: context
+                                                                      .l10n
+                                                                      .avance,
                                                                   onPressed:
                                                                       () {
                                                                     Navigator
                                                                         .push(
                                                                       context,
+                                                                      // ignore: inference_failure_on_instance_creation
                                                                       MaterialPageRoute(
+                                                                          // ignore: lines_longer_than_80_chars
                                                                           builder: (context) =>
-                                                                              Doctorcard()),
+                                                                              // ignore: lines_longer_than_80_chars
+                                                                              Doctorcard(),),
                                                                     );
                                                                   },
                                                                 )
@@ -533,15 +575,14 @@ class DoctorDetail extends StatelessWidget {
                           );
                         },
                       );
-                  
-                      },
+                    },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: const Color.fromARGB(255, 210, 233, 251),
                       padding: const EdgeInsets.symmetric(
                           horizontal: 8, vertical: 0),
                     ),
-                    child: Text(
-                      "View Details",
+                    child: const Text(
+                      'View Details',
                       style: TextStyle(fontSize: 18, color: Colors.blue),
                     ),
                   ),

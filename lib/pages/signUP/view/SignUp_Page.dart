@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:njureel/gen/assets.gen.dart';
+import 'package:njureel/l10n/l10n.dart';
 import 'package:njureel/pages/login/view/login_Page.dart';
 import 'package:njureel/reutilisable/button/view/ButtonReutilisable.dart';
 
@@ -8,6 +9,9 @@ class SignUp_Page extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
+            final screenWidth = MediaQuery.of(context).size.width;
+
     return Scaffold(
       appBar: AppBar(
         backgroundColor: const Color.fromARGB(255, 246, 241, 243),
@@ -18,9 +22,9 @@ class SignUp_Page extends StatelessWidget {
             Navigator.pop(context);
           },
         ),
-        title: const Text(
-          "S'inscrire",
-          style: TextStyle(fontSize: 20, color: Colors.black),
+        title: Text(
+          context.l10n.signUp,
+          style: const TextStyle(fontSize: 20, color: Colors.black),
         ),
         centerTitle: true,
       ),
@@ -82,10 +86,12 @@ class SignUp_Page extends StatelessWidget {
               ),
               const SizedBox(height: 30),
               ButtonReutilisable(
-                text: "S'inscrire",
+                size: screenWidth*0.06,
+                text: context.l10n.signUp,
                 onPressed: () {
                   Navigator.push(
                     context,
+                    // ignore: inference_failure_on_instance_creation
                     MaterialPageRoute(builder: (context) => const Login_Page()),
                   );
                 },
@@ -96,9 +102,9 @@ class SignUp_Page extends StatelessWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      const Text(
-                        "ou continuer avec",
-                        style: TextStyle(fontSize: 16, color: Colors.black),
+                      Text(
+                        context.l10n.continuer,
+                        style: const TextStyle(fontSize: 16, color: Colors.black),
                       ),
                     ],
                   ),
@@ -124,14 +130,15 @@ class SignUp_Page extends StatelessWidget {
                   onTap: () {
                     Navigator.push(
                       context,
+                      // ignore: inference_failure_on_instance_creation
                       MaterialPageRoute(
                         builder: (context) => const Login_Page(),
                       ),
                     );
                   },
-                  child: const Text(
-                    "j'ai déjà un compte",
-                    style: TextStyle(
+                  child: Text(
+                   context.l10n.compte,
+                    style: const TextStyle(
                       fontSize: 16,
                       color: Colors.blue,
                       decoration: TextDecoration.underline,
